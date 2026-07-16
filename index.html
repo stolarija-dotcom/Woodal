@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WOODAL — Aluminijumska i drvo-aluminijumska stolarija</title>
+<meta name="description" content="WOODAL — spoljašnja aluminijumska i drvo-aluminijumska stolarija. Vrata, prozori, harmonika i klizni sistemi. Ovlašćeni prerađivač Schüco i Reynaers. Zakažite merenje.">
+<link rel="icon" type="image/webp" href="assets/woodal-icon.webp">
+<meta property="og:title" content="WOODAL — Aluminijumska i drvo-aluminijumska stolarija">
+<meta property="og:description" content="Spoljašnja aluminijumska i drvo-aluminijumska stolarija. Vrata, prozori, harmonika i klizni sistemi.">
+<meta property="og:type" content="website">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#1A1E1B;background:#FBFAF6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  ::selection{background:#22493A;color:#fff;}
+  a{color:#22493A;text-decoration:none;}
+  a:hover{color:#173026;}
+  h1,h2,h3,p{margin:0;}
+  details summary::-webkit-details-marker{display:none;}
+  details[open] .faq-plus{transform:rotate(45deg);}
+  .usteda-box{cursor:pointer;transition:border-color .25s,box-shadow .25s;}
+  .usteda-box:hover{border-color:#22493A;box-shadow:0 12px 32px rgba(34,73,58,0.12);}
+  .usteda-reveal{max-height:0;opacity:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1),opacity .35s;}
+  .usteda-box:hover .usteda-reveal{max-height:900px;opacity:1;}
+  .usteda-btn{transition:background .25s,color .25s;}
+  .usteda-box:hover .usteda-btn{background:rgba(255,255,255,0.28);color:#FFFFFF;}
+  .usteda-box:hover .usteda-hint{opacity:0;max-height:0;margin:0;}
+  .brand-card{cursor:pointer;}
+  .brand-tap-hint{display:none;}
+  @media(max-width:900px){.brand-tap-hint{display:block;}}
+  @media(max-width:1000px){.hdr-wordmark{display:block !important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;pointer-events:none;}.hero-badgeword{display:none !important;}.hdr-inner{padding-top:10.5px !important;padding-bottom:10.5px !important;}.hero-badge{justify-content:center !important;margin-bottom:8.8px !important;}.hero-badgetag{font-size:10.4px !important;white-space:nowrap;}}
+  .hdr-burger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px;}
+  .hdr-burger span{display:block;width:24px;height:2px;background:#1A1E1B;transition:.25s;}
+  @media(max-width:1000px){
+    .hdr-burger{display:flex;}
+    .hdr-nav{position:absolute !important;top:100% !important;left:0;right:0;background:#FBFAF6;border-bottom:1px solid #E2DDD1;flex-direction:column !important;align-items:stretch !important;gap:0 !important;padding:6px 24px 14px !important;display:none !important;box-shadow:0 12px 24px rgba(26,30,27,0.06);}
+    .hdr-nav.is-open{display:flex !important;}
+    .hdr-nav a{padding:13px 0 !important;border-bottom:1px solid #ECE7DC;font-size:16px !important;}
+    .hdr-cta{display:none !important;}
+    .hdr-wordmark{pointer-events:auto !important;cursor:pointer;}
+    .hdr-logo-icon,.hdr-burger{transition:opacity 1s ease;}
+    .hdr-main.is-scrolled .hdr-logo-icon,.hdr-main.is-scrolled .hdr-burger{opacity:0;pointer-events:none;}
+    #top{padding-top:clamp(19.6px,2.8vw,36.4px) !important;padding-bottom:clamp(24px,3.5vw,44px) !important;}
+    .hero-h1{font-size:clamp(25px,5.4vw,42px) !important;text-align:center;}
+    .hero-cta{justify-content:center !important;}
+    .hero-cta-btn{zoom:0.925;}
+    .hero-cta-sec{font-size:14.8px !important;}
+    .hero-stats{zoom:1 !important;padding-top:10.4px !important;}
+    .hero-stats > div > div:first-child{font-size:21px !important;}
+    .hero-stats > div > div:last-child{font-size:clamp(8px,2.3vw,11px) !important;white-space:nowrap !important;}
+    .sec-partners{padding-top:8.75px !important;padding-bottom:17.96px !important;}
+    .brand-track{--brand-step:-100%;}
+    .brand-card{flex:0 0 100% !important;}
+    .brand-box{min-height:75px;padding:5px !important;text-align:center !important;}
+    .brand-box > div:first-child{justify-content:center !important;margin:7.5px 3px 3px !important;padding:0 !important;}
+    .brand-detail{width:auto !important;text-align:center !important;}
+    .brand-prev{display:flex !important;}
+    .brand-carousel{padding-left:54px;}
+    .brand-nav{opacity:1 !important;pointer-events:auto !important;}
+    .prob-eyebrow{font-size:14px !important;}
+    .prob-title{font-size:25px !important;}
+    .prob-intro{font-size:14px !important;line-height:1.2375 !important;}
+    .prob-track{--prob-step:-100%;}
+    .prob-slide{flex:0 0 100% !important;padding:0 6px !important;}
+    .prob-card-k{font-size:14px !important;}
+    .prob-card-t{font-size:18px !important;}
+    .prob-card-d{font-size:14px !important;}
+    .sec-drugacije{padding-top:clamp(32px,4.5vw,56px) !important;padding-bottom:clamp(32px,4.5vw,56px) !important;}
+    .drug-eyebrow{font-size:14px !important;}
+    .drug-title{font-size:25px !important;}
+    .sec-drugacije h3{font-size:18px !important;}
+    .sec-drugacije p{font-size:14px !important;}
+    .sec-whyus > div > div > div{text-align:center !important;}
+    .statband-grid{grid-template-columns:1fr 1fr !important;}
+    .sec-statband{padding-top:clamp(24px,3vw,36px) !important;padding-bottom:clamp(24px,3vw,36px) !important;}
+    .partners-inner{display:flex !important;flex-direction:column !important;align-items:stretch !important;}
+    .partners-title{align-self:center !important;}
+    .partners-title{order:1;}
+    .brand-carousel{order:2;}
+    .brand-tap-hint{order:3;margin-top:14px !important;}
+    .comp-table{min-width:0 !important;table-layout:fixed;}
+    .comp-table th,.comp-table td{padding:4px 3px !important;}
+    .comp-table th:not(:first-child),.comp-table td:not(:first-child){text-align:center !important;font-size:12px !important;}
+    .comp-wrap{overflow-x:hidden !important;}
+    .process-grid{grid-template-columns:1fr !important;gap:22px !important;}
+    .process-grid > div{padding:22px 20px 0 !important;text-align:center !important;}
+    .garancija-grid{text-align:center !important;}
+    .honesty-body{text-align:center !important;}
+  }
+  @media(max-width:820px){
+    .hero-grid{grid-template-columns:1fr !important;row-gap:clamp(32px,6vw,48px) !important;}
+    .hero-intro{grid-column:1 !important;grid-row:auto !important;order:1;}
+    .hero-media{grid-column:1 !important;grid-row:auto !important;order:2;aspect-ratio:4/5;margin-top:calc(-0.6 * clamp(32px,6vw,48px)) !important;}
+    .hero-copy{grid-column:1 !important;grid-row:auto !important;order:3;text-align:center;font-size:14px !important;margin-top:0 !important;max-width:none !important;}
+    .hero-cta{grid-column:1 !important;grid-row:auto !important;order:4;margin-top:0 !important;margin-bottom:0 !important;}
+    .hero-stats{grid-column:1 !important;grid-row:auto !important;order:5;}
+  }
+</style>
+</helmet>
+<div style="overflow-x:clip;">
+
+  <!-- ============ HEADER ============ -->
+  <header class="hdr-main {{ hdrClass }}" style="position:sticky;top:0;z-index:50;background:#FBFAF6;border-bottom:1px solid #E2DDD1;">
+    <div class="hdr-inner" style="max-width:1180px;margin:0 auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;">
+      <a href="#top" aria-label="WOODAL" style="display:inline-flex;align-items:center;gap:11px;text-decoration:none;">
+        <img class="hdr-logo-icon" src="assets/woodal-icon.webp" alt="" style="height:30px;width:auto;display:block;">
+        <span class="hdr-wordmark" onClick="{{ goTop }}" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:23px;letter-spacing:0.03em;color:#1A1E1B;">WOODAL</span>
+      </a>
+      <nav class="hdr-nav {{ navClass }}" style="display:flex;align-items:center;gap:26px;flex-wrap:wrap;">
+        <a href="#proizvodi" onClick="{{ closeMenu }}" style="font-size:15px;font-weight:500;color:#4E554D;" style-hover="color:#22493A;">Proizvodi</a>
+        <a href="#kako" onClick="{{ closeMenu }}" style="font-size:15px;font-weight:500;color:#4E554D;" style-hover="color:#22493A;">Kako radimo</a>
+        <a href="#usteda" onClick="{{ closeMenu }}" style="font-size:15px;font-weight:500;color:#4E554D;" style-hover="color:#22493A;">Ušteda</a>
+        <a href="#garancija" onClick="{{ closeMenu }}" style="font-size:15px;font-weight:500;color:#4E554D;" style-hover="color:#22493A;">Garancija</a>
+        <a href="#faq" onClick="{{ closeMenu }}" style="font-size:15px;font-weight:500;color:#4E554D;" style-hover="color:#22493A;">Pitanja</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a class="hdr-cta" href="#zakazi" style="display:inline-block;background:#22493A;color:#FFFFFF;font-size:15px;font-weight:600;padding:12px 22px;border-radius:6px;letter-spacing:0.01em;" style-hover="background:#173026;color:#FFFFFF;">Zakaži merenje</a>
+        <button class="hdr-burger" aria-label="Meni" onClick="{{ toggleMenu }}"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" style="scroll-margin-top:80px;padding:clamp(56px,8vw,104px) 24px clamp(48px,7vw,88px);">
+    <div class="hero-grid" style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;column-gap:clamp(40px,5vw,72px);align-items:stretch;">
+      <div class="hero-intro" style="grid-column:1;grid-row:1;">
+        <div class="hero-badge" style="display:flex;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap;">
+          <span class="hero-badgeword" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;letter-spacing:0.06em;color:#22493A;">WOODAL</span>
+          <span class="hero-badgeword" style="width:5px;height:5px;border-radius:50%;background:#C2BBA9;display:inline-block;"></span>
+          <span class="hero-badgetag" style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#6A7168;">Aluminijumska i drvo-aluminijumska stolarija</span>
+        </div>
+        <h1 class="hero-h1" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(36px,5.4vw,60px);line-height:1.06;letter-spacing:-0.02em;color:#1A1E1B;">Nova stolarija bez promaje i kondenzacije.<br><span style="white-space:nowrap;">Izmerimo besplatno,</span><br>ponudu dobiješ za 24h.</h1>
+      </div>
+      <p class="hero-copy" style="grid-column:1;grid-row:2;font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:#4E554D;max-width:56ch;margin-top:26px;"><span style="display:block;font-weight:600;color:#1A1E1B;">PVC ne radimo, i reći ćemo ti zašto.</span><span style="display:block;margin-top:8px;">Premium stolarija po meri, od profila do montaže. Ovlašćeni smo prerađivač Schüco, Reynaers i Cortizo sistema. Za ugradnju odgovaramo 5 godina.</span></p>
+      <div class="hero-cta" style="grid-column:1;grid-row:3;margin-top:34px;margin-bottom:clamp(30px,4vw,40px);display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+        <a class="hero-cta-btn" href="#zakazi" style="display:inline-block;background:#22493A;color:#FFFFFF;font-size:16px;font-weight:600;padding:17px 30px;border-radius:6px;letter-spacing:0.01em;" style-hover="background:#173026;color:#FFFFFF;">Zakaži besplatno merenje</a>
+        <a class="hero-cta-sec" href="#usteda" style="display:inline-block;font-size:16px;font-weight:600;padding:17px 4px;color:#22493A;" style-hover="color:#173026;">Izračunaj uštedu &rarr;</a>
+      </div>
+      <div class="hero-stats" style="grid-column:1;grid-row:4;padding-top:26px;border-top:1px solid #E2DDD1;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,26px);text-align:center;">
+          <div>
+            <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(19px,2.1vw,25px);color:#22493A;letter-spacing:-0.01em;line-height:1.05;white-space:nowrap;">18 godina</div>
+            <div style="font-size:13px;color:#6A7168;margin-top:5px;">rada i iskustva</div>
+          </div>
+          <div>
+            <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(19px,2.1vw,25px);color:#22493A;letter-spacing:-0.01em;line-height:1.05;white-space:nowrap;">40+ projekata</div>
+            <div style="font-size:13px;color:#6A7168;margin-top:5px;">dogovoreno u 2026.</div>
+          </div>
+          <div>
+            <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(19px,2.1vw,25px);color:#22493A;letter-spacing:-0.01em;line-height:1.05;white-space:nowrap;">Milioni &euro;</div>
+            <div style="font-size:13px;color:#6A7168;margin-top:5px;">vrednost projekata</div>
+          </div>
+      </div>
+      <div class="hero-media" style="grid-column:2;grid-row:1 / span 3;position:relative;background:#EEEAE0;border:1px solid #E2DDD1;border-radius:8px;min-height:340px;overflow:hidden;">
+        <video ref="{{ heroARef }}" onEnded="{{ onHeroAEnd }}" onTimeUpdate="{{ onHeroATime }}" poster="assets/alu-wide-start.webp" muted playsinline autoplay preload="auto" style="position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block;background:#EEEAE0;opacity: {{ heroAOp }};">
+          <source src="assets/clip-A-aluminium.mp4" type="video/mp4">
+        </video>
+        <video ref="{{ heroBRef }}" onEnded="{{ onHeroBEnd }}" onTimeUpdate="{{ onHeroBTime }}" poster="assets/wood-alu-wall-start.webp" muted playsinline preload="auto" style="position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block;background:#EEEAE0;opacity: {{ heroBOp }};">
+          <source src="assets/clip-B-woodalu.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARTNERS / BRANDS ============ -->
+  <section class="sec-partners" style="padding:35px 24px 57px;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;background:#FFFFFF;">
+    <div class="partners-inner" style="max-width:920px;margin:0 auto;text-align:center;position:relative;">
+      <span class="partners-title" style="display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:600;color:#1A1E1B;font-family:'Space Grotesk',sans-serif;">Partneri u poslu</span>
+      <p class="brand-tap-hint" style="font-size:12.5px;color:#A9A897;margin:8px 0 0;">Dodirni za više</p>
+      <div class="brand-carousel" style="position:relative;margin-top:16px;padding-right:54px;">
+        <div style="overflow:hidden;">
+          <div class="brand-track" style="display:flex;align-items:flex-start;transition: {{ brandTransition }};transform:translateX({{ brandShift }});will-change:transform;">
+            <sc-for list="{{ brandTrack }}" as="b" hint-placeholder-count="6">
+              <div class="brand-card" onMouseEnter="{{ b.enter }}" onMouseLeave="{{ b.leave }}" onClick="{{ b.enter }}" style="flex:0 0 33.3333%;box-sizing:border-box;padding:0 clamp(6px,0.9vw,11px);">
+                <div class="brand-box" style="border:1px solid; border-color: {{ b.border }};border-radius:10px;padding:16px 18px;background: {{ b.bg }};text-align:left;transition:background-color .28s ease,border-color .28s ease,box-shadow .28s ease;box-shadow: {{ b.shadow }};">
+                  <div style="display:flex;align-items:center;gap:12px;">
+                    <div style="flex:none;width:46px;height:46px;border-radius:8px;overflow:hidden;background:#F4F1EA;border:1px solid #ECE7DC;display:flex;align-items:center;justify-content:center;position:relative;">
+                      <sc-if value="{{ b.isOwn }}" hint-placeholder-val="{{ false }}">
+                        <img src="assets/woodal-icon.webp" alt="WOODAL" style="width:30px;height:30px;object-fit:contain;display:block;">
+                      </sc-if>
+                      <sc-if value="{{ b.isSlot }}" hint-placeholder-val="{{ true }}">
+                        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ b.slotId }}" shape="rounded" radius="6" fit="contain" placeholder="{{ b.name }} logo" hint-size="46px,46px" style="width:46px;height:46px;"></x-import>
+                      </sc-if>
+                    </div>
+                    <div style="min-width:0;">
+                      <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(16px,1.6vw,19px);letter-spacing:0.01em;transition:color .28s ease;color: {{ b.nameColor }};">{{ b.name }}</div>
+                      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.06em;text-transform:uppercase;transition:color .28s ease;color: {{ b.originColor }};margin-top:3px;">{{ b.origin }}</div>
+                    </div>
+                  </div>
+                  <div style="overflow:hidden;transition:max-height .34s ease,opacity .3s ease,margin-top .3s ease;max-height: {{ b.maxH }};opacity: {{ b.op }};margin-top: {{ b.mt }};">
+                    <p class="brand-detail" style="font-size:13.5px;line-height:1.55;transition:color .28s ease;color: {{ b.detailColor }};margin:0;">{{ b.d }}</p>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <button class="brand-nav brand-prev" onClick="{{ brandPrev }}" aria-label="Prethodni brendovi" style="display:none;position:absolute;top:39px;transform:translateY(-50%);left:0;width:44px;height:44px;border-radius:50%;border:1px solid #C9C2B2;background:#FFFFFF;cursor:pointer;align-items:center;justify-content:center;color:#22493A;box-shadow:0 6px 18px rgba(26,30,27,0.12);transition:background .2s,color .2s;z-index:2;" style-hover="background:#22493A;color:#FFFFFF;">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button class="brand-nav brand-next" onClick="{{ brandNext }}" aria-label="Sledeći brendovi" style="position:absolute;top:39px;transform:translateY(-50%);right:0;width:44px;height:44px;border-radius:50%;border:1px solid #C9C2B2;background:#FFFFFF;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#22493A;box-shadow:0 6px 18px rgba(26,30,27,0.12);transition:background .2s,color .2s,opacity .3s;opacity: {{ brandNavOp }};pointer-events: {{ brandNavPe }};" style-hover="background:#22493A;color:#FFFFFF;">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MECHANISM: PROBLEM (carousel) ============ -->
+  <section style="padding:clamp(32px,4.5vw,56px) 24px;">
+    <div style="max-width:1120px;margin:0 auto;">
+      <div style="max-width:820px;margin:0 auto;text-align:center;">
+        <div class="prob-eyebrow" style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#B15A3C;margin-bottom:20px;">Zašto stolarija zakaže &mdash; mehanizam problema</div>
+        <h2 class="prob-title" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Stolariju kupuješ jednom u dvadeset godina. Grešku gledaš svaki dan.</h2>
+        <p class="prob-intro" style="font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:#4E554D;max-width:60ch;margin:24px auto 0;">Ako si već menjao stolariju i ostao nezadovoljan, problem skoro nikad nije bio &bdquo;loš prozor&rdquo;. Problem je bio u tome gde je pošlo naopako &mdash; a to se da objasniti.</p>
+      </div>
+      <div style="margin-top:44px;display:flex;align-items:stretch;gap:14px;">
+        <button onClick="{{ probPrev }}" aria-label="Prethodno" style="flex:none;align-self:center;width:44px;height:44px;border-radius:50%;border:1px solid #C9C2B2;background:#FFFFFF;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#22493A;transition:background .2s,color .2s;" style-hover="background:#22493A;color:#FFFFFF;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div style="flex:1;overflow:hidden;">
+          <div class="prob-track" style="display:flex;align-items:stretch;transition: {{ probTransition }};transform:translateX({{ probShift }});will-change:transform;">
+            <sc-for list="{{ probTrack }}" as="c" hint-placeholder-count="6">
+              <div class="prob-slide" style="flex:0 0 33.3333%;box-sizing:border-box;padding:0 10px;">
+                <div style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:26px;height:100%;box-sizing:border-box;">
+                  <div class="prob-card-k" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#B15A3C;letter-spacing:0.06em;">{{ c.k }}</div>
+                  <h3 class="prob-card-t" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;margin-top:12px;">{{ c.t }}</h3>
+                  <p class="prob-card-d" style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">{{ c.d }}</p>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <button onClick="{{ probNext }}" aria-label="Sledeće" style="flex:none;align-self:center;width:44px;height:44px;border-radius:50%;border:1px solid #C9C2B2;background:#FFFFFF;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#22493A;transition:background .2s,color .2s;" style-hover="background:#22493A;color:#FFFFFF;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MECHANISM: SOLUTION ============ -->
+  <section class="sec-drugacije" style="padding:clamp(64px,9vw,112px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:820px;margin:0 auto;">
+      <div class="drug-eyebrow" style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;text-align:center;">Zašto je kod nas drugačije &mdash; mehanizam rešenja</div>
+      <h2 class="drug-title" style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:22ch;margin:0 auto;text-align:center;">Svako mesto gde drugi zakažu &mdash; kod nas je rešeno unapred.</h2>
+      <div style="margin-top:44px;display:flex;flex-direction:column;gap:18px;">
+
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Spoj sa zidom rešava pravilna, višeslojna montaža</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Spoj rama i zida ne radimo &bdquo;kako stigne&rdquo;. Penu postavljamo u dovoljno slojeva i štitimo je iznutra i spolja da ne upija vlagu. Gde objekat to traži &mdash; najčešće novogradnja &mdash; primenjujemo i RAL montažu. Šta je pravo za tvoj slučaj, inženjer procenjuje na merenju.</p>
+          </div>
+        </div>
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Ivicu stakla mogu da greju tople Termix lajsne</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Umesto hladnog aluminijumskog distancera predlažemo tople &bdquo;warm-edge&rdquo; lajsne kao opciju &mdash; ne stavljamo ih automatski, već objasnimo šta donose i zašto se isplate. One podižu temperaturu na obodu stakla, pa tu više nema rose ni buđi. Detaljno niže.</p>
+          </div>
+        </div>
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Jedna firma &mdash; jedna odgovornost</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Merimo, proizvodimo i ugrađujemo sami. Nema prebacivanja krivice između proizvođača i montera, jer je to isti tim. Za ceo lanac odgovaramo mi, i to piše u ugovoru.</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Nema jeftinog profila &mdash; samo dokazani sistemi</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Tanak profil bez pravog termičkog prekida se uvija i brzo gubi zaptivenost. Zato radimo samo proverene sisteme (Schüco, Reynaers, Cortizo) i biramo profil koji tvom otvoru stvarno odgovara &mdash; ne najjeftiniji, već pravi. Ušteda na pogrešnom profilu se vrati kroz račune i reklamacije.</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Ostajemo tu i posle ugradnje</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Ne biramo se po najnižoj ceni pa nestanemo. Kad zatreba doterivanje ili reklamacija, zoveš isti tim koji je merio i ugradio &mdash; garancija je 5 godina na stolariju i realna, ne samo na papiru.</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:20px;align-items:flex-start;padding:24px;border:1px solid #E2DDD1;border-radius:8px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Jasan dogovor, bez naknadnih troškova</h3>
+            <p style="font-size:16px;line-height:1.6;color:#5A6159;margin-top:8px;">Cenu razlažemo na profil, okov, staklo i ugradnju, da vidiš za šta plaćaš. Sve stoji u ugovoru &mdash; ono što piše u ponudi, to i plaćaš, bez naknadnih troškova i usmenih &bdquo;nesporazuma&rdquo; posle potpisa.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS (2x2) ============ -->
+  <section id="proizvodi" style="scroll-margin-top:80px;padding:clamp(32px,4.5vw,56px) 24px clamp(45px,6.3vw,78px);">
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Šta radimo</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:20ch;margin:0 auto;"><span style="white-space:nowrap;">Aluminijum i drvo-aluminijum</span> &mdash; za svaki otvor Vaše kuće.</h2>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;text-align:left;">
+
+        <div style="border:1px solid #E2DDD1;border-radius:8px;overflow:hidden;background:#FFFFFF;">
+          <div style="aspect-ratio:16/12;border-bottom:1px solid #E2DDD1;overflow:hidden;"><img src="assets/sta-radimo-1-vrata.webp" alt="Aluminijumska ulazna vrata sa skrivenim krilom" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+          <div style="padding:28px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;color:#1A1E1B;">Vrata</h3>
+            <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Ulazna vrata koja se ne uvijaju i ne propuštaju &mdash; aluminijum i drvo-aluminijum, standardna i sa skrivenim krilom, po meri otvora. Radimo ih sami, sa sigurnosnim okovom i toplim staklom, i za njih odgovaramo 5 godina. Boju i završnicu biraš ti, a savet oko izbora je besplatan. Za pojačanu sigurnost radimo i višetačkasto zaključavanje i pancir-staklo tamo gde ima smisla.</p>
+          </div>
+        </div>
+
+        <div style="border:1px solid #E2DDD1;border-radius:8px;overflow:hidden;background:#FFFFFF;">
+          <div style="aspect-ratio:16/12;border-bottom:1px solid #E2DDD1;overflow:hidden;"><img src="assets/sta-radimo-2-prozori.webp" alt="Drvo-aluminijum prozor, detalj okova" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+          <div style="padding:28px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;color:#1A1E1B;">Prozori</h3>
+            <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Aluminijum i drvo-aluminijum, sve tipologije i dimenzije. Termički prekid rešava promaju i kondenzaciju na izvoru &mdash; ne krpi posledice &mdash; a kao dodatnu opciju predlažemo i tople Termix lajsne i objasnimo kada se isplate. Preko 300 ugrađenih pozicija stoji iza toga, uz garanciju i cenu objašnjenu unapred, bez naknadnih troškova. Okov biramo prema veličini i težini krila, da hod ostane lak i posle godina korišćenja.</p>
+          </div>
+        </div>
+
+        <div style="border:1px solid #E2DDD1;border-radius:8px;overflow:hidden;background:#FFFFFF;">
+          <div style="aspect-ratio:16/12;border-bottom:1px solid #E2DDD1;overflow:hidden;"><img src="assets/sta-radimo-3-harmonika.webp" alt="Aluminijumski harmonika sistem" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+          <div style="padding:28px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;color:#1A1E1B;">Harmonika sistemi</h3>
+            <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Otvaraju ceo zid &mdash; slobodan otvor do 12 metara, bez pregrada u pogledu. Veliki paneli traže preciznu proizvodnju i montažu, pa ih merimo, pravimo i ugrađujemo sami, sa jednom odgovornošću za ceo sklop. Termine za sezonu punimo rano &mdash; javi se na vreme. Prag radimo nizak, sa dobrom drenažom, da spoj terase i dnevne sobe deluje kao jedan prostor.</p>
+          </div>
+        </div>
+
+        <div style="border:1px solid #E2DDD1;border-radius:8px;overflow:hidden;background:#FFFFFF;">
+          <div style="aspect-ratio:16/12;border-bottom:1px solid #E2DDD1;overflow:hidden;"><img src="assets/sta-radimo-4-klizni.webp" alt="Klizni lift and slide sistem, minimal frame" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+          <div style="padding:28px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;color:#1A1E1B;">Klizni sistemi</h3>
+            <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Lift &amp; Slide i minimal frame &mdash; maksimum stakla, minimum rama, lak hod i velikih krila. Radimo ih na vrhunskim sistemima (Schüco, Reynaers, Cortizo), sa garancijom 5 godina i poštenim savetom da li ti se klizni sistem uopšte isplati za tvoj otvor. Kombinujemo ih sa toplim staklom i skrivenim vođicama, da izolacija ne trpi zbog velike staklene površine.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US / USP ============ -->
+  <section class="sec-whyus" style="padding:clamp(38px,5.4vw,67px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1100px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Zašto baš mi</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:22ch;margin:0 auto;">Ono što druge firme naplate ekstra, kod nas je deo posla.</h2>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;">
+
+        <div style="border-top:1px solid #E2DDD1;padding-top:24px;text-align:left;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;"><path d="M20 6 9 17l-5-5"/></svg>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;margin-top:16px;">Stručna montaža</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:8px;">Stojimo iza ugradnje, ne samo iza proizvoda &mdash; i biramo montažu koja objektu stvarno treba.</p>
+        </div>
+        <div style="border-top:1px solid #E2DDD1;padding-top:24px;text-align:left;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;"><path d="M14.5 4 20 9.5 8 21.5H2.5V16z"/><path d="M6 12.5 11.5 18"/></svg>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;margin-top:16px;">Nestandardne boje i završnice</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:8px;">Eloksaže i dekor-drvo koje drugi rade sporije i skuplje.</p>
+        </div>
+        <div style="border-top:1px solid #E2DDD1;padding-top:24px;text-align:left;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;"><path d="M3 6h18v5H3z"/><path d="M7 6V4M12 6V4M17 6V4M7 11v3M12 11v3M17 11v3"/></svg>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;margin-top:16px;">Besplatno merenje</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:8px;">Dolazimo na teren pre svake ponude, bez obaveze.</p>
+        </div>
+        <div style="border-top:1px solid #E2DDD1;padding-top:24px;text-align:left;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;margin-top:16px;">Ponuda za 24 sata</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:8px;">Bez razvlačenja. Znaš na čemu si već sutradan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFITS ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;text-align:center;">Šta dobijaš</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:20ch;margin:0 auto;text-align:center;">Šta ovo konkretno znači za tvoj dom.</h2>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px 40px;">
+
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Toplije zimi, tiše cele godine. Promaja i buka spolja ostaju napolju.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Niži računi za grejanje, jer stolarija zaptiva kako treba.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Bez kondenzacije i buđi oko prozora, pa i zdraviji vazduh u sobama.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Jedan sagovornik za merenje, proizvodnju i ugradnju. Ne juriš tri firme.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Bez naknadnih troškova posle potpisa. Cena je objašnjena unapred.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22493A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;"><path d="M20 6 9 17l-5-5"/></svg>
+          <p style="font-size:16px;line-height:1.55;color:#3A413A;margin:0;">Vrednija nekretnina. Kupac odmah vidi kvalitetnu stolariju.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFIT: FINISHES / COLORS ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1000px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Benefit &middot; boje, efekti i drvo-dekor</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:22ch;margin:0 auto;">Boju biraš jednom u dvadeset godina &mdash; zato smelo.</h2>
+      </div>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:18px;max-width:70ch;margin-left:auto;margin-right:auto;">
+        <p style="font-size:16px;line-height:1.65;color:#4E554D;">Standardna bela je najsigurniji izbor &mdash; i onaj koji ćeš najbrže prestati da primećuješ. Antracit, bronza, mat i strukturne završnice, metalik sjaj i drvo-dekor na aluminijumu su ono što zaustavi pogled na fasadi i promeni ceo doživljaj prostora.</p>
+        <p style="font-size:16px;line-height:1.65;color:#4E554D;">Nestandardne završnice radimo najbrže na tržištu. Imamo direktne ugovore sa dobavljačima, pa ono što drugi čekaju sedmicama kod nas ide bez zastoja &mdash; a često i povoljnije.</p>
+        <p style="font-size:16px;line-height:1.65;color:#4E554D;">Stolariju biraš jednom u dvadeset godina. Kada se ton rama, staklo i Termix lajsna lepo uklope, ne dobiješ samo nov prozor &mdash; dobiješ drugačiji ambijent. Tu se isplati malo hrabrosti i kreativnosti, jer taj utisak ostaje dve decenije.</p>
+        <p style="font-size:16px;line-height:1.65;color:#4E554D;">Ne moraš sam da pogodiš kombinaciju. Dogovori kratku konsultaciju sa nama ili svojim arhitektom &mdash; zajedno biramo završnicu koja tvom domu pristaje. Bez žurbe, bez pritiska, i sa uzorcima u ruci.</p>
+      </div>
+
+      <div style="margin-top:40px;overflow:hidden;border-radius:10px;border:1px solid #E2DDD1;">
+        <div style="display:flex;transition:transform .6s cubic-bezier(.4,0,.2,1);transform: translateX({{ slideShift }});">
+
+          <div style="min-width:100%;position:relative;aspect-ratio:1/1;max-height:560px;background:#7C5A32;display:flex;align-items:flex-end;">
+            <img src="assets/color-3-eloksaza-zlato-v2.webp" alt="Eloksaža u tonu zlata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+            <div style="position:relative;width:100%;padding:26px 28px;background:linear-gradient(to top,rgba(15,18,15,0.62),rgba(15,18,15,0));">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#FFFFFF;">Eloksaža &mdash; bronza i šampanj</div>
+              <div style="font-size:15px;line-height:1.5;color:rgba(255,255,255,0.86);margin-top:6px;max-width:54ch;">Plemeniti metalni tonovi koji stare dostojanstveno, bez ljuštenja boje.</div>
+            </div>
+          </div>
+
+          <div style="min-width:100%;position:relative;aspect-ratio:1/1;max-height:560px;background:#2E3235;display:flex;align-items:flex-end;">
+            <img src="assets/color-4-antracit-sljokice.webp" alt="Antracit sa sitnim metalik šljokicama" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+            <div style="position:relative;width:100%;padding:26px 28px;background:linear-gradient(to top,rgba(15,18,15,0.62),rgba(15,18,15,0));">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#FFFFFF;">Antracit i mat strukture</div>
+              <div style="font-size:15px;line-height:1.5;color:rgba(255,255,255,0.86);margin-top:6px;max-width:54ch;">Najtraženiji moderan ton (RAL 7016), u glatkoj ili strukturnoj, mekoj na dodir završnici.</div>
+            </div>
+          </div>
+
+          <div style="min-width:100%;position:relative;aspect-ratio:1/1;max-height:560px;background:#5E3F24;display:flex;align-items:flex-end;">
+            <img src="assets/color-5-brun-sable-2650.webp" alt="Brun Sablé 2650 — strukturna braon" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+            <div style="position:relative;width:100%;padding:26px 28px;background:linear-gradient(to top,rgba(15,18,15,0.6),rgba(15,18,15,0));">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#FFFFFF;">Brun Sablé 2650</div>
+              <div style="font-size:15px;line-height:1.5;color:rgba(255,255,255,0.9);margin-top:6px;max-width:54ch;">Topla braon sa finom peskiranom strukturom &mdash; mekana na dodir, mat, bez sjaja.</div>
+            </div>
+          </div>
+
+          <div style="min-width:100%;position:relative;aspect-ratio:1/1;max-height:560px;background:#5E3F24;display:flex;align-items:flex-end;">
+            <img src="assets/color-1-drvo-dekor.webp" alt="Drvo-dekor folija na aluminijumu" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+            <div style="position:relative;width:100%;padding:26px 28px;background:linear-gradient(to top,rgba(15,18,15,0.62),rgba(15,18,15,0));">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#FFFFFF;">Drvo-dekor na aluminijumu</div>
+              <div style="font-size:15px;line-height:1.5;color:rgba(255,255,255,0.86);margin-top:6px;max-width:54ch;">Hrast, orah, tik &mdash; toplina drveta na spoljašnjem aluminijumu, bez farbanja i održavanja.</div>
+            </div>
+          </div>
+
+          <div style="min-width:100%;position:relative;aspect-ratio:1/1;max-height:560px;background:#2E3235;display:flex;align-items:flex-end;">
+            <img src="assets/color-2-bikolor.webp" alt="Bikolor — svetli drvo-dekor unutra, RAL 8019 mat spolja" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+            <div style="position:relative;width:100%;padding:26px 28px;background:linear-gradient(to top,rgba(15,18,15,0.66),rgba(15,18,15,0));">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#FFFFFF;">Bikolor &mdash; dve boje</div>
+              <div style="font-size:15px;line-height:1.5;color:rgba(255,255,255,0.9);margin-top:6px;max-width:54ch;">Jedna boja spolja da prati fasadu, druga iznutra da prati enterijer. Dva ambijenta, jedan prozor.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div style="display:flex;gap:9px;justify-content:center;margin-top:20px;">
+        <sc-for list="{{ dots }}" as="dot" hint-placeholder-count="5">
+          <button onClick="{{ dot.go }}" aria-label="Prikaži uzorak" style="width:9px;height:9px;border-radius:50%;border:none;cursor:pointer;padding:0;background: {{ dot.bg }};"></button>
+        </sc-for>
+      </div>
+
+      <div style="text-align:center;margin-top:34px;">
+        <a href="#zakazi" style="display:inline-block;background:#22493A;color:#FFFFFF;font-size:16px;font-weight:600;padding:16px 30px;border-radius:6px;" style-hover="background:#173026;color:#FFFFFF;">Dogovori konsultaciju o završnicama</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFIT: TERMIX WARM EDGE ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(36px,5vw,64px);align-items:center;">
+      <div>
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:18px;">Benefit &middot; tople &bdquo;warm-edge&rdquo; lajsne</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.1;letter-spacing:-0.02em;color:#1A1E1B;">Termix distancer &mdash; tamo gde staklo obično &bdquo;plače&rdquo;.</h2>
+        <div style="margin-top:26px;display:flex;flex-direction:column;gap:18px;">
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Šta je to.</strong> Između dva stakla u paketu stoji lajsna koja ih drži na razmaku. Klasična je od aluminijuma. Kao opciju nudimo <strong style="color:#1A1E1B;font-weight:600;">Termix</strong> &mdash; toplu lajsnu od kompozita, tzv. &bdquo;warm edge&rdquo;. Ne ugrađujemo je automatski: predlažemo je, objasnimo prednosti i zašto se u tvom slučaju isplati &mdash; odluka je na tebi.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Zašto je bitna.</strong> Aluminijumska lajsna provodi hladnoću do same ivice stakla. Ivica postane najhladnija tačka prozora &mdash; tu se prvo skuplja kondenzacija, a vremenom i buđ. Termix prekida taj toplotni most, pa je obod stakla topliji nekoliko stepeni.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Kako utiče na kvalitet.</strong> Manja kondenzacija po ivici, bolja izolacija celog otvora (bolja Uw vrednost), i duži vek zaptivke jer je manje temperaturnih šokova na spoju. To je razlika između &bdquo;nov prozor&rdquo; i &bdquo;prozor koji zaista greje&rdquo;.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Boje.</strong> Termix lajsna se bira u tonu uz staklo i ram &mdash; crna, siva, bela, braon i drugi tonovi &mdash; da linija po obodu stakla bude diskretna i uredna, a ne siva aluminijumska crta.</p>
+        </div>
+      </div>
+      <div style="border:1px solid #E2DDD1;border-radius:8px;aspect-ratio:4/3;min-height:280px;overflow:hidden;background:#EEEAE0;">
+        <img src="assets/staklo-troslojno-termix.webp" alt="Presek troslojnog stakla sa crnim Termix lajsnama" style="width:100%;height:100%;object-fit:cover;display:block;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFIT: OKOV / HARDWARE ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px clamp(28px,3.5vw,39px);">
+    <div style="max-width:760px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:18px;">Benefit &middot; okov koji ne popušta</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.1;letter-spacing:-0.02em;color:#1A1E1B;max-width:20ch;margin:0 auto;">Okov je mehanika prozora &mdash; deo koji svaki dan radi.</h2>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:18px;text-align:left;">
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:#4E554D;">Profil i staklo se ne pomeraju &mdash; okov se pomera na svako otvaranje i zatvaranje. To su šarke, škare, zavrtnji i tačke zaključavanja koje krilo drže u ramu i priljubljuju ga uz zaptivku. Kad je okov dobar, krilo naleže ravnomerno po celom obodu i prozor <strong style="color:#1A1E1B;font-weight:600;">dihtuje godinama</strong>; kad nije, krilo vremenom &bdquo;padne&rdquo;, počne da zapinje i struže o ram, iako su profil i staklo sasvim dobri.</p>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:#4E554D;">Zato ga biramo prema težini i veličini krila, a ne po najnižoj ceni. Loš okov drži samo na par tačaka, pa se negde stvara zazor &mdash; odatle <strong style="color:#1A1E1B;font-weight:600;">promaja i zvižduk na jednom uglu</strong> iako je prozor nov, a tačke zaključavanja vremenom popuste, pa slabi i zaptivenost i sigurnost od provale.</p>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:#4E554D;">Dobar okov se ne menja &mdash; <strong style="color:#1A1E1B;font-weight:600;">šteluje se</strong>. Ima regulaciju u tri pravca (levo-desno, gore-dole i pritisak krila na zaptivku), pa se krilo dovede u ravan, uklone se trljanje i zazori, a pred zimu pojača priljubljenost. To je rutinsko doterivanje koje radimo mi &mdash; za razliku od bezimenog okova bez rezervnih delova, kod kojeg sitan kvar znači zamenu celog krila ili prozora.</p>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:#4E554D;">Kaljeni čelik, zaštita od korozije i nosivi mehanizam biran prema masi krila znače desetine hiljada ciklusa bez propadanja &mdash; krilo ne pada, ne zapinje i ostaje zaptiveno. Zato radimo isključivo proverene marke sa rezervnim delovima dostupnim godinama unapred: <strong style="color:#1A1E1B;font-weight:600;">Siegenia</strong>, <strong style="color:#1A1E1B;font-weight:600;">Maco</strong> i <strong style="color:#1A1E1B;font-weight:600;">Fapim</strong>. Njihove profile i logotipe vidiš među partnerima gore.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Predlog vizuala za sekciju okova (stoji ispod sekcije) -->
+  <section style="padding:0 24px clamp(48px,7vw,88px);">
+    <div style="max-width:560px;margin:0 auto;">
+      <div style="position:relative;border:1px solid #E2DDD1;border-radius:12px;overflow:hidden;background:#EEEAE0;aspect-ratio:16/10;">
+        <img src="assets/okov-tacke-zakljucavanja.webp" alt="Prozor u boji RAL 7016 antracit sa označenim tačkama zaključavanja, šarkama, škarama i nosivim ležajem krila" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+      </div>
+      <p style="font-size:13px;line-height:1.6;color:#8A8B7E;margin-top:14px;text-align:center;">Prozor u boji RAL 7016 (antracit) sa označenim delovima okova &mdash; tačke zaključavanja po obodu, gornja i donja šarka, ugaoni prenosnik i nosivi ležaj krila.</p>
+    </div>
+  </section>
+
+  <!-- section divider -->
+  <div aria-hidden="true" style="max-width:1100px;margin:0 auto;padding:0 24px;">
+    <div style="display:flex;align-items:center;gap:18px;">
+      <div style="flex:1;height:1px;background:#E2DDD1;"></div>
+      <div style="width:9px;height:9px;transform:rotate(45deg);background:#B15A3C;flex:none;"></div>
+      <div style="width:5px;height:5px;transform:rotate(45deg);background:#C9C2B2;flex:none;"></div>
+      <div style="flex:1;height:1px;background:#E2DDD1;"></div>
+    </div>
+  </div>
+
+  <section style="padding:clamp(64px,9vw,112px) 24px;">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(36px,5vw,64px);align-items:center;">
+      <div style="order:2;">
+        <div style="position:relative;overflow:hidden;border-radius:8px;border:1px solid #E2DDD1;">
+          <div style="display:flex;transition:transform .5s cubic-bezier(.4,0,.2,1);transform:translateX({{ ralShift }});">
+            <sc-for list="{{ ralSlides }}" as="r" hint-placeholder-count="2">
+              <div style="min-width:100%;position:relative;aspect-ratio:4/3;min-height:280px;background: {{ r.bg }};display:flex;align-items:flex-end;">
+                <img src="{{ r.img }}" alt="{{ r.title }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+                <span style="position:absolute;top:12px;right:12px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:12px;letter-spacing:0.04em;text-transform:uppercase;padding:6px 12px;border-radius:100px;background: {{ r.tagBg }};color:#FFFFFF;">{{ r.tag }}</span>
+                <div style="position:relative;width:100%;padding:24px 26px;background:linear-gradient(to top,rgba(15,18,15,0.68),rgba(15,18,15,0));">
+                  <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(18px,2vw,22px);color:#FFFFFF;">{{ r.title }}</div>
+                  <div style="font-size:14px;line-height:1.5;color:rgba(255,255,255,0.88);margin-top:6px;">{{ r.d }}</div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <button onClick="{{ ralPrev }}" aria-label="Prethodno" style="position:absolute;top:50%;left:12px;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(251,250,246,0.92);cursor:pointer;display:flex;align-items:center;justify-content:center;color:#22493A;" style-hover="background:#FFFFFF;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button onClick="{{ ralNext }}" aria-label="Sledeće" style="position:absolute;top:50%;right:12px;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(251,250,246,0.92);cursor:pointer;display:flex;align-items:center;justify-content:center;color:#22493A;" style-hover="background:#FFFFFF;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div style="display:flex;gap:9px;justify-content:center;margin-top:16px;">
+          <sc-for list="{{ ralDots }}" as="rd" hint-placeholder-count="2">
+            <button onClick="{{ rd.go }}" aria-label="Prikaži" style="width:9px;height:9px;border-radius:50%;border:none;cursor:pointer;padding:0;background: {{ rd.bg }};"></button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="order:1;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:18px;">Montaža &middot; realno i odgovorno</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.1;letter-spacing:-0.02em;color:#1A1E1B;">Montaža koju objekat stvarno traži &mdash; ne po šablonu.</h2>
+        <div style="margin-top:26px;display:flex;flex-direction:column;gap:18px;">
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Šta je RAL montaža.</strong> Ugradnja po nemačkim RAL smernicama, gde se spoj rama i zida zatvara u tri ravni: parna brana iznutra, termo i zvučna izolacija u sredini, paropropusna a vodonepropusna traka spolja.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Kada ima smisla.</strong> Puna RAL montaža je izvodljiva pre svega na novim objektima. Kod zamene stolarije potpuna RAL montaža najčešće nije ni izvodljiva ni odgovorna &mdash; može se primeniti delimično (na primer odgovarajuća folija na pojedinim spojevima), ali ne uvek i ne svuda. Šta je stvarno moguće, procenjuje naš inženjer na merenju.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Standardna montaža radi odlično.</strong> Nju izvodimo PUR penom u dovoljnom broju slojeva. Kada se spoj zaštiti kako treba &mdash; iznutra od strane molera, spolja od strane fasadera &mdash; takva ugradnja služi besprekorno. Naša klima realno nije izložena ekstremnim, ruskim temperaturama, pa preterivanje nema smisla.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4E554D;"><strong style="color:#1A1E1B;font-weight:600;">Naše obećanje.</strong> Ne prodajemo ti RAL po svaku cenu. Biramo montažu koja tvom objektu stvarno treba i objasnimo zašto &mdash; pošteno, i kad nas to košta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STAT BAND (moved below montaža) ============ -->
+  <section class="sec-statband" style="padding:clamp(48px,6vw,72px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div class="statband-grid" style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;text-align:center;">
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(40px,5vw,56px);line-height:1;color:#22493A;letter-spacing:-0.02em;">18</div>
+        <div style="font-size:15px;color:#5A6159;margin-top:12px;">godina rada</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(40px,5vw,56px);line-height:1;color:#22493A;letter-spacing:-0.02em;">300+</div>
+        <div style="font-size:15px;color:#5A6159;margin-top:12px;">završenih projekata</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(40px,5vw,56px);line-height:1;color:#22493A;letter-spacing:-0.02em;">5 god.</div>
+        <div style="font-size:15px;color:#5A6159;margin-top:12px;">garancija na ugradnju</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(40px,5vw,56px);line-height:1;color:#22493A;letter-spacing:-0.02em;">100%</div>
+        <div style="font-size:15px;color:#5A6159;margin-top:12px;">poštovanje dogovorenih rokova</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PVC vs AL vs DRVO-AL ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;">
+    <div style="max-width:1050px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">PVC, aluminijum i drvo-aluminijum</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Odnos cene i kvaliteta &mdash; ko je kada u prednosti.</h2>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;max-width:66ch;margin:22px auto 0;">Na našem tržištu PVC se najviše prodaje &mdash; jer je najjeftiniji i &bdquo;dovoljno dobar&rdquo; za većinu standardnih otvora. To je pošteno reći. Ali jeftinije nije uvek i pametnije: svaki materijal ima svoje mesto, i evo gde koji stvarno blista.</p>
+      </div>
+
+      <div class="comp-wrap" style="margin-top:40px;overflow-x:auto;border:1px solid #E2DDD1;border-radius:10px;background:#FFFFFF;">
+        <table class="comp-table" style="width:100%;min-width:640px;border-collapse:collapse;font-size:15px;">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:18px 20px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:0.04em;text-transform:uppercase;color:#6A7168;border-bottom:1px solid #E2DDD1;">Kriterijum</th>
+              <th style="text-align:left;padding:18px 20px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;color:#1A1E1B;border-bottom:1px solid #E2DDD1;">PVC</th>
+              <th style="text-align:left;padding:18px 20px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;color:#1A1E1B;border-bottom:1px solid #E2DDD1;background:#F4F1E9;">Aluminijum</th>
+              <th style="text-align:left;padding:18px 20px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;color:#22493A;border-bottom:1px solid #E2DDD1;background:#EAF0EC;">Drvo-aluminijum</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Početna cena</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;">Najniža</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;background:#FAF8F2;">Srednja do viša</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;background:#F3F7F4;">Najviša</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Velike staklene površine</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Ograničeno (ugiba se)</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#FAF8F2;">Odlično</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#F3F7F4;">Odlično</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Toplotna izolacija (Uw)</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Dobra</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;background:#FAF8F2;">Dobra (sa prekidom)</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#F3F7F4;">Najbolja</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Trajnost i stabilnost boje</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Dobra (može da požuti)</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#FAF8F2;">Odlična</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#F3F7F4;">Odlična</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Izgled i tanki profili</td>
+              <td style="padding:16px 20px;color:#4E554D;border-bottom:1px solid #EDE9DF;">Deblji ram</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#FAF8F2;">Vitak, moderan ram</td>
+              <td style="padding:16px 20px;color:#22493A;font-weight:600;border-bottom:1px solid #EDE9DF;background:#F3F7F4;">Vitak + topao enterijer</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;color:#1A1E1B;font-weight:600;">U prednosti kad&hellip;</td>
+              <td style="padding:16px 20px;color:#5A6159;">budžet je uzak i otvori standardni</td>
+              <td style="padding:16px 20px;color:#5A6159;background:#FAF8F2;">tražiš velike otvore, moderan izgled i trajnost</td>
+              <td style="padding:16px 20px;color:#5A6159;background:#F3F7F4;">želiš vrhunsku izolaciju i topao dom</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:15px;line-height:1.65;color:#4E554D;max-width:74ch;margin:24px auto 0;text-align:center;">Mi PVC ne radimo &mdash; ne zato što je loš, već zato što iza aluminijuma i drvo-aluminijuma možemo da stanemo 20 godina bez kompromisa. Kada je PVC pravi izbor baš za tebe, reći ćemo ti to iskreno.</p>
+    </div>
+  </section>
+
+  <!-- ============ ENERGY SAVINGS CALCULATOR ============ -->
+  <section id="usteda" style="scroll-margin-top:80px;padding:clamp(45px,6.3vw,78px) 24px;background:#F1EEE6;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1000px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Kalkulator uštede</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Koliko toplote (i para) godišnje beži kroz prozor.</h2>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;max-width:62ch;margin:22px auto 0;">Uporedi dva prozora preko broja <strong style="color:#1A1E1B;font-weight:600;">Uw</strong> &mdash; što je manji, to manje toplote prolazi kroz gotov otvor. Uštedu računamo na grejanje i hlađenje jedne prostorije, izraženo u evrima godišnje.</p>
+      </div>
+
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:stretch;">
+
+        <!-- controls -->
+        <div style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:10px;padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;gap:24px;">
+          <div>
+            <label style="display:block;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#22493A;margin-bottom:10px;">Vaš izbor</label>
+            <select value="{{ aKey }}" onChange="{{ onA }}" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-size:16px;color:#1A1E1B;padding:14px 14px;border:1px solid #C9C2B2;border-radius:7px;background:#FBFAF6;appearance:none;cursor:pointer;">
+              <option value="cs77">Reynaers Masterline 8 &middot; aluminijum &mdash; Uw 0.9</option>
+              <option value="drvoal">WOODAL drvo-aluminijum &mdash; Uw 0.6</option>
+              <option value="aluris">Aluris T6700 &middot; aluminijum &mdash; Uw 1.3</option>
+              <option value="pvc">Prosečan PVC prozor &mdash; Uw 1.7</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#6A7168;margin-bottom:10px;">Poredite sa</label>
+            <select value="{{ bKey }}" onChange="{{ onB }}" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-size:16px;color:#1A1E1B;padding:14px 14px;border:1px solid #C9C2B2;border-radius:7px;background:#FBFAF6;appearance:none;cursor:pointer;">
+              <option value="cs77">Reynaers Masterline 8 &middot; aluminijum &mdash; Uw 0.9</option>
+              <option value="drvoal">WOODAL drvo-aluminijum &mdash; Uw 0.6</option>
+              <option value="aluris">Aluris T6700 &middot; aluminijum &mdash; Uw 1.3</option>
+              <option value="pvc">Prosečan PVC prozor &mdash; Uw 1.7</option>
+            </select>
+            <div style="margin-top:14px;padding:14px;border:1px dashed #C9C2B2;border-radius:8px;background:#FBFAF6;">
+              <label style="display:block;font-size:13px;font-weight:600;letter-spacing:0.02em;color:#22493A;margin-bottom:8px;">&hellip; ili upiši svoj Uw</label>
+              <input type="number" step="0.1" min="0.3" max="3" value="{{ bUwVal }}" onInput="{{ onBUw }}" placeholder="npr. 1.3" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-size:16px;color:#1A1E1B;padding:12px 14px;border:1px solid #C9C2B2;border-radius:7px;background:#FFFFFF;">
+              <p style="font-size:13px;line-height:1.5;color:#8A8B7E;margin-top:8px;">Ako upišeš vrednost, poredimo baš sa njom &mdash; recimo Uw koji ti je neko drugi ponudio.</p>
+            </div>
+          </div>
+          <div>
+            <label style="display:block;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#6A7168;margin-bottom:10px;">Površina otvora u prostoriji (m²)</label>
+            <input type="number" min="0.5" max="100" step="0.5" value="{{ openingVal }}" onInput="{{ onOpening }}" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-size:16px;color:#1A1E1B;padding:14px 14px;border:1px solid #C9C2B2;border-radius:7px;background:#FBFAF6;">
+            <p style="font-size:13px;line-height:1.5;color:#8A8B7E;margin-top:10px;">Podrazumevano 2 m² (jedan prozor). Više pozicija, veći ili manji otvor &mdash; samo promeni broj, jer kroz otvor i beži toplota.</p>
+          </div>
+        </div>
+
+        <!-- result -->
+        <div style="background:#22493A;border-radius:10px;padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;color:#FFFFFF;">
+          <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+            <div style="font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#9DBBAC;">Ušteda godišnje</div>
+            <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(44px,7vw,64px);line-height:1;letter-spacing:-0.02em;margin-top:8px;">≈ {{ saveYear }}</div>
+            <div style="font-size:15px;color:#C7D6CC;margin-top:8px;">u odnosu na &bdquo;{{ nameB }}&rdquo;, za 20 godina ≈ {{ save20 }}</div>
+          </div>
+        </div>
+
+      </div>
+      <div style="max-width:62ch;margin:18px auto 0;text-align:center;">
+        <p style="font-size:15px;line-height:1.65;color:#5A6159;">Ušteda na računu je samo <strong style="color:#1A1E1B;font-weight:600;">jedan</strong> parametar kvalitetne stolarije &mdash; i jedini koji se lako izračuna. Ostalo &mdash; elegancija, moderne linije, čvrstoća i dugovečnost &mdash; teško je staviti na papir, ali većina ljudi odmah oseti i razume koliko to zapravo vredi.</p>
+      </div>
+      <div style="text-align:center;margin-top:30px;">
+        <a href="#zakazi" style="display:inline-block;background:#22493A;color:#FFFFFF;font-size:16px;font-weight:600;padding:16px 30px;border-radius:6px;" style-hover="background:#173026;color:#FFFFFF;">Hoću procenu gubitka preko stolarije za moju kuću</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section id="kako" style="scroll-margin-top:80px;padding:clamp(45px,6.3vw,78px) 24px;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;text-align:center;">Kako radimo</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:18ch;margin:0 auto;text-align:center;">Pet koraka, od poziva do garancije.</h2>
+      <div class="process-grid" style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;">
+
+        <div style="border-top:2px solid #22493A;padding:22px 20px 0 0;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#22493A;letter-spacing:0.08em;">01</div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;margin-top:14px;">Besplatno merenje</h3>
+          <p style="font-size:14px;line-height:1.55;color:#5A6159;margin-top:8px;">Dođemo na teren i izmerimo sve sami.</p>
+        </div>
+        <div style="border-top:2px solid #22493A;padding:22px 20px 0 0;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#22493A;letter-spacing:0.08em;">02</div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;margin-top:14px;">Ponuda za 24 sata</h3>
+          <p style="font-size:14px;line-height:1.55;color:#5A6159;margin-top:8px;">Dobiješ jasnu ponudu sa objašnjenjem cene.</p>
+        </div>
+        <div style="border-top:2px solid #22493A;padding:22px 20px 0 0;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#22493A;letter-spacing:0.08em;">03</div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;margin-top:14px;">Proizvodnja</h3>
+          <p style="font-size:14px;line-height:1.55;color:#5A6159;margin-top:8px;">Pravimo po tvojim merama, na proverenim sistemima.</p>
+        </div>
+        <div style="border-top:2px solid #22493A;padding:22px 20px 0 0;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#22493A;letter-spacing:0.08em;">04</div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;margin-top:14px;">Ugradnja</h3>
+          <p style="font-size:14px;line-height:1.55;color:#5A6159;margin-top:8px;">Naši ljudi rade montažu po pravilima struke, čisto i dosledno.</p>
+        </div>
+        <div style="border-top:2px solid #22493A;padding:22px 20px 0 0;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;color:#22493A;letter-spacing:0.08em;">05</div>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;margin-top:14px;">Garancija 5 godina</h3>
+          <p style="font-size:14px;line-height:1.55;color:#5A6159;margin-top:8px;">Ostajemo tu i posle ugradnje.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL PROOF: PRINCIPI STRUKE ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px clamp(64px,9vw,112px);background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Šta kaže struka</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Ne veruj nama na reč &mdash; ovo su pravila fizike i priznatih standarda.</h2>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;max-width:66ch;margin:22px auto 0;">Ne izmišljamo tuđe reči. Prenosimo stavove priznatih instituta, standarda i struke &mdash; sa izvorom ispod svake tvrdnje &mdash; a sve to jednako važi za kvalitetnu aluminijumsku i drvo-aluminijumsku stolariju.</p>
+      </div>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px 28px;">
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Najhladnija tačka izolacionog stakla je njegova ivica. Topli distancer podiže temperaturu oboda i sprečava kondenzaciju i buđ &mdash; deblje staklo tu ne pomaže.&rdquo;</p>
+          <a href="https://passivehouse.com" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: Passive House Institute &nearr;</a>
+        </div>
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Kvalitet ugradnje odlučuje o stvarnom učinku prozora. Spoj sa zidom mora biti zaptiven iznutra jače nego spolja &mdash; iznutra zaptiveno, spolja paropropusno.&rdquo;</p>
+          <a href="https://www.ift-rosenheim.de" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: ift Rosenheim &nearr;</a>
+        </div>
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Uw vrednost se računa za ceo prozor &mdash; ram, staklo i distancer zajedno &mdash; a ne samo za staklo. Zato broj na sertifikatu ne govori sve.&rdquo;</p>
+          <a href="https://www.iso.org/standard/64995.html" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: standard EN ISO 10077 &nearr;</a>
+        </div>
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Kroz prozore i vrata odlazi znatan deo toplote doma. Zamena slabe stolarije kvalitetnom osetno smanjuje gubitke i račune za energiju.&rdquo;</p>
+          <a href="https://www.energy.gov/energysaver/windows-doors-and-skylights" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: U.S. Department of Energy &nearr;</a>
+        </div>
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Aluminijum sa termičkim prekidom nosi velike staklene površine bez deformacija &mdash; vitkiji ram, više svetla i dug vek uz stabilnu boju.&rdquo;</p>
+          <a href="https://www.reynaers.com" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: Reynaers Aluminium &nearr;</a>
+        </div>
+
+        <div style="border-left:2px solid #22493A;padding:6px 0 6px 22px;">
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:17px;line-height:1.45;color:#1A1E1B;">&bdquo;Drvo-aluminijum spaja toplinu drveta u enterijeru sa otpornošću aluminijuma spolja &mdash; nizak Uw uz minimalno održavanje, bez farbanja fasadne strane.&rdquo;</p>
+          <a href="https://www.detail.de" target="_blank" rel="noopener" style="display:inline-block;font-size:13px;letter-spacing:0.02em;color:#22493A;margin-top:14px;border-bottom:1px solid #C9C2B2;padding-bottom:1px;" style-hover="color:#173026;">Izvor: DETAIL, arhitektonski magazin &nearr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO SPOT A GOOD OFFER + PROJECTS ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px clamp(64px,9vw,112px);">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Kako da prepoznaš dobru ponudu</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Tri stvari po kojima ćeš znati da te niko ne &bdquo;uvaljuje&rdquo;.</h2>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;max-width:62ch;margin:22px auto 0;">Pre nego što potpišeš bilo kome &mdash; nama ili konkurenciji &mdash; ovo su pitanja koja odvajaju stručnjaka od prodavca. Ako neko na njih nema jasan odgovor, znaš na čemu si.</p>
+      </div>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;">
+        <div style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:28px;">
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Pitaj kako rešavaju spoj sa zidom</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Spoj rama i zida je mesto gde nastaje promaja, pa način ugradnje bira se prema objektu. Mi procenimo situaciju i predložimo pravo rešenje &mdash; tamo gde uslovi dozvoljavaju preporučujemo RAL montažu, jer tu prozor stvarno zaptiva.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:28px;">
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Traži izlazak na teren pre ponude</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Ozbiljna ponuda nastaje tek posle merenja na licu mesta. Mi izađemo, izmerimo svaki otvor i vidimo stanje špaletni &mdash; pa tek onda pravimo ponudu koja se kasnije ne menja.</p>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:28px;">
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Pitaj ko odgovara ako pukne</h3>
+          <p style="font-size:15px;line-height:1.6;color:#5A6159;margin-top:10px;">Ako proizvođač i monter nisu ista firma, odgovornost pada između njih &mdash; a ti plaćaš. Kod nas je to jedan potpis i jedna garancija.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:48px;">
+        <div style="font-size:16px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#1A1E1B;margin-bottom:20px;text-align:center;">Naši radovi &mdash; samo ono što smo stvarno izveli</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+
+          <div>
+            <div style="background:#EEEAE0;border:1px solid #E2DDD1;border-radius:8px;aspect-ratio:15/17;overflow:hidden;"><img src="assets/rad-porodicna-kuca.webp" alt="Porodična kuća u izgradnji — drvo-dekor stolarija sa RAL montažom" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;" /></div>
+            <div style="margin-top:12px;">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Porodična kuća</div>
+              <div style="font-size:13px;color:#6A7168;margin-top:4px;">Drvo-dekor stolarija &middot; RAL montaža na novogradnji</div>
+            </div>
+          </div>
+
+          <div>
+            <div style="background:#EEEAE0;border:1px solid #E2DDD1;border-radius:8px;aspect-ratio:15/17;overflow:hidden;"><img src="assets/rad-lucni-prozor.webp" alt="Lučni prozor u kamenoj fasadi — crna aluminijumska stolarija" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:12px;">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Lučni prozor</div>
+              <div style="font-size:13px;color:#6A7168;margin-top:4px;">Crna aluminijumska stolarija &middot; lučni nadprozornik u kamenu</div>
+            </div>
+          </div>
+
+          <div>
+            <div style="background:#EEEAE0;border:1px solid #E2DDD1;border-radius:8px;aspect-ratio:15/17;overflow:hidden;"><img src="assets/rad-aframe.webp" alt="Vikendica sa A-frame stolarijom u crnoj boji, visine 4 m" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div style="margin-top:12px;">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Vikendica &mdash; A-frame</div>
+              <div style="font-size:13px;color:#6A7168;margin-top:4px;">RAL 7021 &middot; drvo-al stolarija &middot; visina 4 m</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Reči naših klijenata</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Ono što su strahovali pre &mdash; i šta kažu posle.</h2>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;max-width:62ch;margin:22px auto 0;">Najčešće brige pre kupovine su iste. Evo kako su ih rešili ljudi koji su prošli kroz ceo proces sa nama.</p>
+      </div>
+      <div style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;">
+
+        <div style="background:#FBFAF6;border:1px solid #E2DDD1;border-radius:10px;padding:30px;display:flex;flex-direction:column;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;line-height:0.6;color:#C9C2B2;">&bdquo;</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:10px;flex:1;">Plašio sam se da je aluminijum &bdquo;hladan&rdquo; i da će mi se ložiti kondenzacija po prozorima. Objasnili su mi tople lajsne i termički prekid, i pokazali na svom objektu. Druga zima &mdash; nijedne kapi na staklu.</p>
+          <div style="margin-top:20px;display:flex;align-items:center;gap:14px;">
+            <div style="width:52px;height:52px;border-radius:50%;overflow:hidden;border:1px solid #E2DDD1;flex:none;"><img src="assets/recenzent-1-marko.webp" alt="Marko P." style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Marko P.</div>
+              <div style="font-size:13px;color:#6A7168;">porodična kuća &middot; Novi Sad</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:#FBFAF6;border:1px solid #E2DDD1;border-radius:10px;padding:30px;display:flex;flex-direction:column;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;line-height:0.6;color:#C9C2B2;">&bdquo;</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:10px;flex:1;">Mislila sam da je drvo-aluminijum preskup luksuz koji ne mogu da opravdam. Razložili su mi cenu na stavke i uporedili račune. Razlika u komforu i izgledu potpuno vredi &mdash; i ne kajem se ni dinar.</p>
+          <div style="margin-top:20px;display:flex;align-items:center;gap:14px;">
+            <div style="width:52px;height:52px;border-radius:50%;overflow:hidden;border:1px solid #E2DDD1;flex:none;"><img src="assets/recenzent-2-jelena.webp" alt="Jelena T." style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Jelena T.</div>
+              <div style="font-size:13px;color:#6A7168;">stan u novogradnji &middot; Beograd</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:#FBFAF6;border:1px solid #E2DDD1;border-radius:10px;padding:30px;display:flex;flex-direction:column;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;line-height:0.6;color:#C9C2B2;">&bdquo;</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:10px;flex:1;">Najviše me je bilo strah &bdquo;naknadnih troškova&rdquo; koje smo već doživeli sa prethodnim majstorom. Cena iz ponude bila je cena na kraju &mdash; ni dinar više. I kad je jedna pozicija kasnila, sami su spustili cenu, bez rasprave.</p>
+          <div style="margin-top:20px;display:flex;align-items:center;gap:14px;">
+            <div style="width:52px;height:52px;border-radius:50%;overflow:hidden;border:1px solid #E2DDD1;flex:none;"><img src="assets/recenzent-3-nenad-ana.webp" alt="Nenad i Ana" style="width:100%;height:100%;object-fit:cover;display:block;" /></div>
+            <div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;">Nenad i Ana</div>
+              <div style="font-size:13px;color:#6A7168;">renoviranje &middot; Kragujevac</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GUARANTEE + HONESTY ============ -->
+  <section id="garancija" style="scroll-margin-top:80px;padding:clamp(45px,6.3vw,78px) 24px clamp(51px,7.2vw,90px);">
+    <div style="max-width:1100px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Garancija</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:18ch;margin:0 auto;">Garancija koju možeš da pročitaš.</h2>
+      <div class="garancija-grid" style="margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;text-align:left;">
+
+        <div style="border:1px solid #E2DDD1;border-radius:8px;padding:30px;background:#FFFFFF;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,38px);color:#22493A;letter-spacing:-0.02em;">-5%</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:16px;">Kasnimo li sa ugradnjom 7 dana, cena je niža za 5%. Bez pitanja i bez objašnjavanja.</p>
+        </div>
+        <div style="border:1px solid #E2DDD1;border-radius:8px;padding:30px;background:#FFFFFF;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,38px);color:#22493A;letter-spacing:-0.02em;">Fiksna cena</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:16px;">Ono što piše u ponudi, to i plaćaš. Bez naknadnih troškova posle potpisa.</p>
+        </div>
+        <div style="border:1px solid #E2DDD1;border-radius:8px;padding:30px;background:#FFFFFF;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,38px);color:#22493A;letter-spacing:-0.02em;">5 godina</div>
+          <p style="font-size:16px;line-height:1.6;color:#3A413A;margin-top:16px;">Garancija na kompletnu stolariju. Na staklo, roletne i prateće elemente stoji <strong style="color:#1A1E1B;font-weight:600;">2 godine</strong> garancije.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SCARCITY ============ -->
+  <section style="padding:clamp(56px,7vw,96px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Zašto ne primamo neograničeno poslova</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.1;letter-spacing:-0.02em;color:#1A1E1B;max-width:24ch;margin:0 auto;">Merenje radi naš tim lično &mdash; ne pozivni centar.</h2>
+      <div style="margin-top:26px;display:flex;flex-direction:column;gap:18px;">
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;">Da bismo držali rok i kvalitet ugradnje, nedeljno primamo ograničen broj novih objekata. Merenje i ugradnju ne dajemo podizvođačima, pa je broj termina realno ograničen brojem naših ljudi na terenu.</p>
+        <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#4E554D;">To nije marketinški trik &mdash; to je razlog zašto kod nas rok ne pada i zašto uvek znaš ko ti je ugradio stolariju.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HONESTY / POŠTEN SAVET ============ -->
+  <section style="padding:clamp(45px,6.3vw,78px) 24px;">
+    <div style="max-width:1100px;margin:0 auto;text-align:center;">
+      <div style="max-width:820px;margin-left:auto;margin-right:auto;padding:clamp(36px,5vw,56px);background:#22493A;border-radius:12px;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#9DBBAC;margin-bottom:18px;">Ono što nas zaista izdvaja</div>
+        <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(24px,3.2vw,36px);line-height:1.12;letter-spacing:-0.02em;color:#FFFFFF;max-width:22ch;margin:0 auto;">Pošten savet &mdash; čak i kad nas to košta.</h3>
+        <div class="honesty-body" style="margin-top:26px;display:flex;flex-direction:column;gap:18px;text-align:left;">
+          <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#D5E0D6;">Merenje i savet su besplatni i bez obaveze. Izađemo, izmerimo i kažemo ti šta je stvarno pravi izbor za tvoju kuću &mdash; i onda kada to znači da nećeš kupiti kod nas.</p>
+          <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#D5E0D6;">Ako nešto nema smisla za tvoj objekat, reći ćemo ti &mdash; makar time izgubili posao. Radije ne prodamo, nego da prodamo pogrešno. Ne guramo skuplji sistem ni RAL montažu ako ti realno ne trebaju.</p>
+          <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:#D5E0D6;">Na konsultaciji dobiješ <strong style="color:#FFFFFF;font-weight:600;">tačan predlog, rešenje i savet</strong> prilagođen baš tvom objektu &mdash; ne prodaju po svaku cenu. To je poštenje i integritet na kojima gradimo ime već 18 godina.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ URGENCY / WARNING ============ -->
+  <section style="padding:clamp(56px,7vw,96px) 24px;background:#F1EEE6;border-top:1px solid #E2DDD1;border-bottom:1px solid #E2DDD1;">
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#B15A3C;margin-bottom:22px;">Ako ostaviš za kasnije</div>
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:20ch;margin:0 auto;">Još jedna zima promaje je isti račun i ista rosa na staklu.</h2>
+      <div style="margin:26px auto 0;max-width:60ch;display:flex;flex-direction:column;gap:18px;">
+        <p style="font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:#4E554D;">Problem sa stolarijom ne miruje dok čeka. Stari prozori i dalje šure, ružni su i samo čekaju na zamenu, a hladna ivica stakla svake zime iznova hvata rosu i, vremenom, buđ. Za šest meseci brišeš isto staklo, plaćaš isti previsok račun i i dalje tražiš firmu kojoj možeš da veruješ &mdash; samo je prošla još jedna sezona.</p>
+        <p style="font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:#4E554D;">Razumemo &mdash; ovo je velika, skupa i pomalo stresna odluka, i sasvim je normalno odlagati je za &bdquo;sledeće proleće&rdquo;. Zato te ne guramo. Ali kad budeš spreman, tu smo kroz ceo proces: od merenja, preko izbora sistema, do garancije &mdash; jedan sagovornik, bez prebacivanja krivice.</p>
+      </div>
+      <div style="margin:30px auto 0;max-width:60ch;padding:22px 26px;background:#FFFFFF;border:1px solid #E2DDD1;border-radius:10px;">
+        <span style="font-size:clamp(15px,1.5vw,17px);line-height:1.5;color:#3A413A;"><strong style="font-family:'Space Grotesk',sans-serif;font-weight:600;color:#1A1E1B;">40+ porodica</strong> je već ove godine rešilo temu stolarije &mdash; svaka odložena sezona je samo još jedna ista zima.</span>
+      </div>
+      <div style="margin-top:34px;">
+        <a href="#zakazi" style="display:inline-block;background:#22493A;color:#FFFFFF;font-size:16px;font-weight:600;padding:16px 30px;border-radius:6px;letter-spacing:0.01em;" style-hover="background:#173026;color:#FFFFFF;">Zakaži besplatno merenje</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" style="scroll-margin-top:80px;padding:clamp(45px,6.3vw,78px) 24px;">
+    <div style="max-width:820px;margin:0 auto;">
+      <div style="text-align:center;">
+        <div style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#22493A;margin-bottom:20px;">Česta pitanja</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-0.02em;color:#1A1E1B;max-width:22ch;margin:0 auto;">Ono što ljudi pitaju pre nego što odluče.</h2>
+      </div>
+      <div style="margin-top:40px;display:flex;flex-direction:column;gap:12px;">
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Zašto ne radite PVC?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Jer se opredeljujemo za ono iza čega možemo da stanemo 20 godina. Aluminijum i drvo-aluminijum drže velika staklena polja bez uvijanja, imaju duži vek i bolju stabilnost boje. Gde PVC ima smisla &mdash; reći ćemo ti, ali ga sami ne radimo da ne bismo pravili kompromis na kvalitetu ugradnje.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Da li se na aluminijumu stvara kondenzacija?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Ne, kad je urađeno kako treba. Radimo profile sa termičkim prekidom, a po potrebi predlažemo i tople Termix lajsne na ivici stakla kao opciju, pa nema hladne tačke na kojoj se skuplja rosa. Uz RAL montažu nema kondenzacije ni na spoju rama i zida.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Da li mi RAL montaža stvarno treba?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Puna RAL montaža ima smisla pre svega na novogradnji. Kod zamene stolarije potpuna RAL montaža obično nije ni izvodljiva ni odgovorna &mdash; radi se delimično, tamo gde ima smisla. Standardna montaža PUR penom u dovoljno slojeva, dobro zaštićena iznutra i spolja, kod naše klime služi odlično. Šta je pravo za tvoj objekat, inženjer procenjuje na merenju.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Koliko se čeka i koliko traje ugradnja?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Ponudu dobiješ za 24 sata od merenja. Rok proizvodnje zavisi od sistema i količine i uvek ga kažemo unapred, a piše i u ugovoru. Kasnimo li sa ugradnjom 7 dana, cena je niža za 5%.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Kako se formira cena i može li da poskupi posle potpisa?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Cenu razložimo na profil, okov, staklo i ugradnju, da vidiš za šta plaćaš. Ono što piše u ponudi, to i plaćaš &mdash; nema naknadnih troškova posle potpisa.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Koliko se održava drvo-aluminijum?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Spolja je aluminijum, pa nema farbanja ni lakiranja kao kod čistog drveta &mdash; kišu i sunce trpi aluminijum. Iznutra ostaje toplina i izgled drveta. Održavanje je praktično kao kod aluminijuma, uz komfor drveta u prostoru.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Mogu li nestandardne boje i završnice?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Da &mdash; eloksaže, dekor-drvo i nestandardne RAL tonove radimo brže i povoljnije nego što je uobičajeno. Boju biraš uz staklo i Termix lajsnu, da ceo otvor izgleda kao celina.</p>
+        </details>
+
+        <details style="background:#FFFFFF;border:1px solid #E2DDD1;border-radius:8px;padding:4px 24px;">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#1A1E1B;">Šta ako nešto krene naopako posle ugradnje?<span class="faq-plus" style="flex:none;font-family:'IBM Plex Sans';font-weight:400;font-size:26px;line-height:1;color:#22493A;transition:transform .2s;">+</span></summary>
+          <p style="font-size:16px;line-height:1.65;color:#5A6159;padding:0 0 22px;margin:0;">Zoveš nas, i mi izlazimo &mdash; jer smo isti oni koji su merili, proizveli i ugradili. Garancija na stolariju je 5 godina, na staklo i prateće elemente 2 godine. Grešku ne krijemo, rešavamo je.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section id="zakazi" style="scroll-margin-top:80px;padding:clamp(64px,9vw,112px) 24px;background:#FFFFFF;border-top:1px solid #E2DDD1;">
+    <div style="max-width:900px;margin:0 auto;background:#22493A;border-radius:8px;padding:clamp(40px,6vw,72px);text-align:center;">
+      <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;max-width:22ch;margin:0 auto;">Izmerimo, pošaljemo ponudu za 24 sata, i kažemo ti pošteno na čemu si.</h2>
+
+      <sc-if value="{{ contactSent }}" hint-placeholder-val="{{ false }}">
+        <div style="margin:34px auto 0;max-width:560px;background:#2E5A48;border:1px solid #3C6D57;border-radius:10px;padding:28px 26px;color:#EAF0EC;font-size:16px;line-height:1.6;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:20px;color:#FFFFFF;margin-bottom:8px;">Hvala! Zahtev je poslat.</div>
+          Javljamo se u najkraćem roku da dogovorimo termin merenja.
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ contactOpen }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ onContact }}" style="margin:34px auto 0;max-width:620px;text-align:left;display:flex;flex-direction:column;gap:16px;">
+          <label style="display:flex;flex-direction:column;gap:7px;">
+            <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Ime i prezime <span style="color:#E7A98C;">*</span></span>
+            <input type="text" required="required" value="{{ fNameVal }}" onInput="{{ onFName }}" placeholder="npr. Marko Marković" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;" />
+          </label>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+            <label style="display:flex;flex-direction:column;gap:7px;">
+              <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Email <span style="color:#E7A98C;">*</span></span>
+              <input type="email" required="required" value="{{ fEmailVal }}" onInput="{{ onFEmail }}" placeholder="tvoj@email.com" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:7px;">
+              <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Broj telefona <span style="color:#E7A98C;">*</span></span>
+              <input type="tel" required="required" value="{{ fPhoneVal }}" onInput="{{ onFPhone }}" placeholder="06x xxx xxxx" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;" />
+            </label>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px;">
+            <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Adresa i grad <span style="color:#E7A98C;">*</span></span>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+            <label style="display:flex;flex-direction:column;gap:7px;">
+              <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Adresa</span>
+              <input type="text" required="required" placeholder="Ulica i broj" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:7px;">
+              <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Grad</span>
+              <input type="text" required="required" placeholder="npr. Novi Sad" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;" />
+            </label>
+          </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:9px;">
+            <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Tip objekta <span style="color:#E7A98C;">*</span></span>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <label style="flex:1;min-width:150px;display:flex;align-items:center;gap:10px;padding:13px 16px;border:1px solid #3C6D57;border-radius:7px;background:#245040;cursor:pointer;color:#EAF0EC;font-size:15px;">
+                <input type="radio" name="tip-objekta" value="Starogradnja" required="required" style="accent-color:#E7A98C;width:17px;height:17px;flex:none;" />Starogradnja
+              </label>
+              <label style="flex:1;min-width:150px;display:flex;align-items:center;gap:10px;padding:13px 16px;border:1px solid #3C6D57;border-radius:7px;background:#245040;cursor:pointer;color:#EAF0EC;font-size:15px;">
+                <input type="radio" name="tip-objekta" value="Novogradnja" required="required" style="accent-color:#E7A98C;width:17px;height:17px;flex:none;" />Novogradnja
+              </label>
+            </div>
+          </div>
+          <label style="display:flex;flex-direction:column;gap:7px;">
+            <span style="font-size:13px;font-weight:600;letter-spacing:0.02em;color:#C5D6CB;">Napomena &mdash; opiši šta ti treba</span>
+            <textarea rows="5" placeholder="Npr. menjam sve prozore u kući, zanima me drvo-aluminijum, dvoja terasna vrata, rok do jeseni…" style="font-family:'IBM Plex Sans',sans-serif;font-size:15px;line-height:1.55;color:#1A1E1B;padding:14px 15px;border:1px solid #3C6D57;border-radius:7px;background:#F1EEE6;resize:vertical;min-height:120px;"></textarea>
+          </label>
+          <div style="margin-top:6px;display:flex;flex-direction:column;align-items:center;gap:16px;">
+            <button type="submit" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:17px;color:#1A1E1B;background:#F1EEE6;border:1px solid #3C6D57;border-radius:7px;padding:17px 30px;cursor:pointer;transition:background 0.3s ease,color 0.3s ease,transform 0.3s ease;" style-hover="background:#173026 !important;color:#F1EEE6 !important;transform:scale(1.03);">Pošalji zahtev za besplatno merenje</button>
+            <button type="button" onClick="{{ openSched }}" style="display:inline-flex;align-items:center;gap:10px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:15px;color:#C4E538;background:none;border:none;padding:4px 8px;cursor:pointer;transition:color 0.25s ease,transform 0.25s ease;" style-hover="color:#FFFFFF !important;transform:scale(1.03);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="flex:none;"><circle cx="12" cy="12" r="10" fill="#C4E538"></circle><path d="M9.2 7.6c-.3 0-.6.1-.8.4-.3.3-.9.9-.9 2.1 0 1.3.9 2.5 1 2.6.1.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.3-.2-.5-.3-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.1-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.4-1.4-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.3Z" fill="#22493A"></path></svg>
+              Zakaži besplatan Viber ili WhatsApp poziv
+            </button>
+            <sc-if value="{{ schedError }}" hint-placeholder-val="{{ false }}">
+              <div style="width:100%;display:flex;gap:10px;align-items:flex-start;background:#3A1F17;border:1px solid #C77A5A;border-radius:8px;padding:13px 15px;color:#F3D9CC;font-size:14px;line-height:1.5;text-align:left;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E7A98C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:1px;"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                <span>Da bi zakazao poziv, prvo unesi <strong style="color:#FFFFFF;">ime i prezime</strong>, <strong style="color:#FFFFFF;">email</strong> i <strong style="color:#FFFFFF;">broj telefona</strong> u formular iznad.</span>
+              </div>
+            </sc-if>
+          </div>
+        </form>
+      </sc-if>
+    </div>
+  </section>
+
+  <!-- ============ SCHEDULER MODAL ============ -->
+  <sc-if value="{{ schedOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeSched }}" style="position:fixed;inset:0;z-index:100;background:rgba(20,26,22,0.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:20px;">
+      <div onClick="{{ stop }}" style="width:100%;max-width:560px;max-height:90vh;overflow:auto;background:#FBFAF6;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,0.35);">
+
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:26px 28px 20px;border-bottom:1px solid #E2DDD1;">
+          <div>
+            <div style="display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#22493A;">
+              <span style="display:inline-flex;width:22px;height:22px;border-radius:50%;background:#22493A;color:#FFFFFF;align-items:center;justify-content:center;font-size:11px;">15</span>
+              Besplatan poziv &middot; 15 min
+            </div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:23px;color:#1A1E1B;margin:12px 0 0;letter-spacing:-0.01em;">Zakaži termin za poziv</h3>
+            <p style="font-size:14px;line-height:1.55;color:#5A6159;margin:8px 0 0;">Izaberi dan i vreme &mdash; zovemo te na Viber ili WhatsApp.</p>
+          </div>
+          <button type="button" onClick="{{ closeSched }}" aria-label="Zatvori" style="flex:none;width:38px;height:38px;border-radius:8px;border:1px solid #E2DDD1;background:#FFFFFF;color:#5A6159;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s;" style-hover="background:#22493A !important;color:#FFFFFF !important;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <sc-if value="{{ schedNotDone }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:22px 28px 8px;">
+            <div style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#6A7168;margin-bottom:12px;">Dan</div>
+            <div style="display:flex;gap:9px;overflow-x:auto;padding-bottom:4px;">
+              <sc-for list="{{ schedDays }}" as="d" hint-placeholder-count="5">
+                <button type="button" onClick="{{ d.pick }}" style="flex:none;min-width:78px;padding:12px 10px;border-radius:9px;border:1px solid; border-color: {{ d.border }};background: {{ d.bg }};cursor:pointer;text-align:center;transition:background .18s,border-color .18s;">
+                  <div style="font-size:12px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color: {{ d.dowColor }};">{{ d.dow }}</div>
+                  <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;color: {{ d.numColor }};margin-top:3px;">{{ d.num }}</div>
+                  <div style="font-size:11px;color: {{ d.monColor }};margin-top:1px;">{{ d.mon }}</div>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="padding:18px 28px 8px;">
+            <div style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#6A7168;margin-bottom:12px;">Vreme &mdash; {{ schedDayLabel }}</div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:9px;">
+              <sc-for list="{{ schedSlots }}" as="s" hint-placeholder-count="12">
+                <button type="button" onClick="{{ s.pick }}" style="padding:11px 6px;border-radius:8px;border:1px solid; border-color: {{ s.border }};background: {{ s.bg }};color: {{ s.color }};font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:14px;cursor:pointer;transition:background .16s,border-color .16s,color .16s;">{{ s.time }}</button>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="padding:20px 28px 28px;">
+            <button type="button" onClick="{{ schedConfirm }}" disabled="{{ schedDisabled }}" style="width:100%;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:16px;color: {{ schedBtnColor }};background: {{ schedBtnBg }};border:none;border-radius:8px;padding:16px 24px;cursor: {{ schedBtnCursor }};pointer-events: {{ schedBtnPe }};transition:background .2s,transform .2s;" style-hover="background:#173026 !important;transform:scale(1.02);">{{ schedBtnLabel }}</button>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ schedDone }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:34px 28px 34px;text-align:center;">
+            <div style="width:58px;height:58px;border-radius:50%;background:#22493A;display:flex;align-items:center;justify-content:center;margin:0 auto;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;color:#1A1E1B;margin:18px 0 0;">Termin je rezervisan</h3>
+            <p style="font-size:15px;line-height:1.6;color:#4E554D;margin:10px auto 0;max-width:34ch;">Zovemo te <strong style="color:#22493A;">{{ schedResult }}</strong>. Poziv traje oko 15 minuta.</p>
+            <button type="button" onClick="{{ closeSched }}" style="margin-top:22px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:15px;color:#FFFFFF;background:#22493A;border:none;border-radius:8px;padding:14px 28px;cursor:pointer;transition:background .2s;" style-hover="background:#173026 !important;">U redu</button>
+          </div>
+        </sc-if>
+
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="background:#1A1E1B;padding:clamp(48px,6vw,72px) 24px;">
+    <div style="max-width:1100px;margin:0 auto;">
+
+      <!-- newsletter -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(28px,5vw,56px);align-items:start;padding-bottom:clamp(36px,5vw,48px);border-bottom:1px solid #2E332E;">
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,26px);color:#F5F5F2;letter-spacing:-0.01em;">Korisni saveti &mdash; svake dve nedelje</div>
+          <p style="font-size:15px;line-height:1.6;color:#9AA298;margin-top:12px;max-width:46ch;">Kratko i korisno, bez spama. Prijavom dobijaš:</p>
+          <ul style="list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:9px;">
+            <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:#B8BEB3;"><span style="color:#7FB59B;flex:none;">&#10003;</span>Kako da prepoznaš dobru od loše stolarije i montaže pre nego što platiš.</li>
+            <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:#B8BEB3;"><span style="color:#7FB59B;flex:none;">&#10003;</span>Praktične savete za manje promaje, kondenzacije i računa za grejanje.</li>
+            <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;color:#B8BEB3;"><span style="color:#7FB59B;flex:none;">&#10003;</span>Naše projekte, poređenja sistema i povremene popuste za pretplatnike.</li>
+          </ul>
+        </div>
+        <div>
+          <sc-if value="{{ subbed }}" hint-placeholder-val="{{ false }}">
+            <div style="background:#22493A;border-radius:8px;padding:18px 20px;color:#EAF0EC;font-size:15px;line-height:1.55;">Hvala! Prijava je zabeležena &mdash; prvi savet stiže uskoro.</div>
+          </sc-if>
+          <sc-if value="{{ notSubbed }}" hint-placeholder-val="{{ true }}">
+            <form onSubmit="{{ onSubscribe }}" style="display:flex;gap:10px;flex-wrap:wrap;">
+              <input type="email" required="required" value="{{ mailVal }}" onInput="{{ onMail }}" placeholder="tvoj@email.rs" style="flex:1;min-width:180px;font-family:'IBM Plex Sans',sans-serif;font-size:15px;color:#F5F5F2;padding:14px 16px;border:1px solid #3A413A;border-radius:7px;background:#242924;">
+              <button type="submit" style="flex:none;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:15px;color:#1A1E1B;background:#F5F5F2;border:none;border-radius:7px;padding:14px 22px;cursor:pointer;" style-hover="background:#E1E4DC;">Prijavi se</button>
+            </form>
+            <p style="font-size:12px;line-height:1.5;color:#6D746A;margin-top:10px;">Odjava jednim klikom, u svakom mejlu. Email ne delimo ni sa kim.</p>
+          </sc-if>
+        </div>
+      </div>
+
+      <!-- main footer -->
+      <div style="display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-top:clamp(36px,5vw,48px);">
+        <div>
+          <span style="display:inline-flex;align-items:center;gap:11px;"><img src="assets/woodal-door-light.webp" alt="" style="height:30px;width:auto;display:block;"><span style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:23px;letter-spacing:0.03em;color:#F5F5F2;">WOODAL</span></span>
+          <p style="font-size:14px;line-height:1.6;color:#9AA298;margin-top:16px;max-width:34ch;">Aluminijumska i drvo-aluminijumska spoljašnja stolarija. Ovlašćeni prerađivač Schüco, Reynaers i Cortizo sistema.</p>
+          <div style="margin-top:20px;display:flex;gap:10px;">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" style="width:40px;height:40px;border-radius:9px;border:1px solid #3A413A;display:flex;align-items:center;justify-content:center;color:#C7CCC4;transition:background .2s,color .2s,border-color .2s;" style-hover="background:#22493A;color:#FFFFFF;border-color:#22493A;">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" style="width:40px;height:40px;border-radius:9px;border:1px solid #3A413A;display:flex;align-items:center;justify-content:center;color:#C7CCC4;transition:background .2s,color .2s,border-color .2s;" style-hover="background:#22493A;color:#FFFFFF;border-color:#22493A;">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6C16.6 2.5 15.7 2.4 14.6 2.4c-2.3 0-3.9 1.4-3.9 4v2.1H8v3h2.7V21h3.3v-8.5h2.5l.4-3z"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" style="width:40px;height:40px;border-radius:9px;border:1px solid #3A413A;display:flex;align-items:center;justify-content:center;color:#C7CCC4;transition:background .2s,color .2s,border-color .2s;" style-hover="background:#22493A;color:#FFFFFF;border-color:#22493A;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2l5 2.8-5 2.8z" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div style="display:flex;gap:clamp(32px,6vw,72px);flex-wrap:wrap;">
+          <div>
+            <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#6D746A;margin-bottom:14px;">Sajt</div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <a href="#proizvodi" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">Proizvodi</a>
+              <a href="#usteda" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">Kalkulator uštede</a>
+              <a href="#garancija" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">Garancija</a>
+              <a href="#faq" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">Pitanja</a>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#6D746A;margin-bottom:14px;">Kontakt</div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <a href="tel:+381631011900" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">+381 63 1011 900</a>
+              <a href="tel:+38163680940" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">+381 63 680 940</a>
+              <a href="mailto:stolarija@woodal.rs" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">stolarija@woodal.rs</a>
+              <a href="https://woodal.rs" style="font-size:15px;color:#D5D8D2;" style-hover="color:#FFFFFF;">woodal.rs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:40px;padding-top:24px;border-top:1px solid #2E332E;font-size:13px;color:#6D746A;">© 2026 WOODAL. Sva prava zadržana.</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;hdd&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:2500,&quot;tsType&quot;:&quot;number&quot;,&quot;min&quot;:1500,&quot;max&quot;:4000,&quot;step&quot;:50,&quot;unit&quot;:&quot;°dan&quot;,&quot;section&quot;:&quot;Kalkulator uštede&quot;},&quot;cenaGrejanje&quot;:{&quot;editor&quot;:&quot;float&quot;,&quot;default&quot;:0.11,&quot;tsType&quot;:&quot;number&quot;,&quot;min&quot;:0.05,&quot;max&quot;:0.30,&quot;step&quot;:0.01,&quot;unit&quot;:&quot;€/kWh&quot;,&quot;section&quot;:&quot;Kalkulator uštede&quot;},&quot;cenaStruje&quot;:{&quot;editor&quot;:&quot;float&quot;,&quot;default&quot;:0.15,&quot;tsType&quot;:&quot;number&quot;,&quot;min&quot;:0.05,&quot;max&quot;:0.40,&quot;step&quot;:0.01,&quot;unit&quot;:&quot;€/kWh&quot;,&quot;section&quot;:&quot;Kalkulator uštede&quot;}}">
+class Component extends DCLogic {
+  state = { menuOpen: false, room: 20, opening: 2, aKey: 'cs77', bKey: 'pvc', bUw: '', slide: 0, prob: 0, pi: 0, pNoAnim: false, probPaused: false, brand: null, mail: '', subbed: false, contactSent: false, ral: 0, bi: 0, bNoAnim: false, bPaused: false, bHover: null, sched: false, schedDayIdx: 0, schedTime: null, schedDoneFlag: false, fName: '', fEmail: '', fPhone: '', schedErr: false };
+
+  schedDayList() {
+    const dows = ['Ned', 'Pon', 'Uto', 'Sre', 'Čet', 'Pet', 'Sub'];
+    const mons = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'avg', 'sep', 'okt', 'nov', 'dec'];
+    const out = [];
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    while (out.length < 5) {
+      d.setDate(d.getDate() + 1);
+      if (d.getDay() === 0) continue; // preskoči nedelju
+      out.push({ dow: dows[d.getDay()], num: d.getDate(), mon: mons[d.getMonth()], full: dows[d.getDay()] + ' ' + d.getDate() + '. ' + mons[d.getMonth()] });
+    }
+    return out;
+  }
+  schedTimeList() {
+    const out = [];
+    const push = (from, to) => {
+      for (let m = from; m < to; m += 15) {
+        const h = Math.floor(m / 60), mm = m % 60;
+        out.push((h < 10 ? '0' + h : h) + ':' + (mm === 0 ? '00' : mm));
+      }
+    };
+    push(9 * 60, 12 * 60);
+    push(15 * 60, 18 * 60);
+    return out;
+  }
+
+  ralData() {
+    return [
+      { img: 'assets/montaza-losa-budj.webp', bg: 'linear-gradient(135deg,#6E4231,#8A5138)', tag: 'Loše', tagBg: '#B15A3C', title: '', d: '' },
+      { img: 'assets/montaza-dobra-opcija-1.webp', bg: 'linear-gradient(135deg,#22493A,#2E5E4A)', tag: 'Dobro', tagBg: '#22493A', title: 'Kad valja — pravilna, slojevita montaža', d: '' },
+    ];
+  }
+
+  componentDidMount() {
+    this._t = setInterval(() => this.setState((s) => ({ slide: (s.slide + 1) % 5 })), 3500);
+    this.startProbLoop();
+    this.startBrandLoop();
+    this._onScroll = () => {
+      const doc = document.documentElement;
+      const y = window.scrollY || doc.scrollTop;
+      const sc = y > 30;
+      if (sc !== this.state.scrolled) this.setState({ scrolled: sc });
+      if (!this.state.bPaused) return;
+      const max = (doc.scrollHeight - window.innerHeight) || 1;
+      const frac = y / max;
+      if (frac >= 0.3) this.setState({ bPaused: false });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+  }
+  startBrandLoop() {
+    if (this._bt) clearInterval(this._bt);
+    const N = this.brands().length;
+    this._bt = setInterval(() => {
+      if (this.state.bPaused || this.state.bNoAnim) return;
+      this.setState((s) => {
+        const bi = s.bi + 1;
+        if (bi >= N) {
+          setTimeout(() => this.setState({ bi: 0, bNoAnim: true }, () => {
+            requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ bNoAnim: false })));
+          }), 620);
+        }
+        return { bi };
+      });
+    }, 3000);
+  }
+  startProbLoop() {
+    if (this._p) clearInterval(this._p);
+    this._p = setInterval(() => {
+      if (!this.state.probPaused) this.probNext();
+    }, 7000);
+  }
+
+  probNext() {
+    const N = this.problems().length;
+    this.setState((s) => {
+      const pi = s.pi + 1;
+      if (pi >= N) {
+        setTimeout(() => this.setState({ pi: 0, pNoAnim: true }, () => {
+          requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ pNoAnim: false })));
+        }), 620);
+      }
+      return { pi };
+    });
+  }
+
+  probPrev() {
+    const N = this.problems().length;
+    if (this.state.pi <= 0) {
+      this.setState({ pi: N, pNoAnim: true }, () => {
+        requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ pNoAnim: false, pi: N - 1 })));
+      });
+    } else {
+      this.setState((s) => ({ pi: s.pi - 1 }));
+    }
+  }
+  componentWillUnmount() {
+    if (this._t) clearInterval(this._t);
+    if (this._p) clearInterval(this._p);
+    if (this._bt) clearInterval(this._bt);
+    if (this._onScroll) window.removeEventListener('scroll', this._onScroll);
+  }
+
+  systems() {
+    return {
+      cs77:   { name: 'Reynaers Masterline 8', uw: 0.9 },
+      drvoal: { name: 'WOODAL drvo-aluminijum', uw: 0.6 },
+      aluris: { name: 'Aluris T6700', uw: 1.3 },
+      pvc:    { name: 'Prosečan PVC prozor', uw: 1.7 },
+    };
+  }
+
+  problems() {
+    return [
+      { k: 'Spoj sa zidom', t: 'Promaja pored rama, ne kroz prozor', d: 'Prozor je nov, ali je spoj sa zidom ostao nezaštićen. Pena upija vlagu, UV je razgrađuje, pa vazduh i voda prolaze na spoju rama i zida. Odatle promaja koju svi krive na „prozor”.' },
+      { k: 'Ivica stakla', t: 'Kondenzacija po obodu stakla, vremenom i buđ', d: 'Klasična aluminijumska distanca između stakala provodi hladnoću do ivice. Tu je staklo najhladnije, tu se skuplja rosa i vremenom buđ. Sredina stakla je suva — obod nije, a upravo obod prvi otkaže.' },
+      { k: 'Podeljena odgovornost', t: 'Niko ne priznaje grešku, svako krivi drugog', d: 'Jedna firma proda profil, druga montira. Kad krene naopako, proizvođač kaže da je kriva montaža, monter da je kriv profil. Ti si u sredini i plaćaš ponovo, a problem ostaje nerešen.' },
+      { k: 'Neadekvatna stolarija', t: 'Jeftin profil, skupa greška', d: 'Tanak profil bez pravog termičkog prekida se uvija, propušta i brzo gubi zaptivenost. Ušteda pri kupovini se za par sezona vrati kroz račune i reklamacije. Na kraju plaćaš dvaput — profil, pa zamenu.' },
+      { k: 'Neadekvatan saradnik', t: 'Majstor koji se posle ne javlja, garancija na papiru', d: 'Bira se samo po najnižoj ceni, a posle ugradnje ga nema. Kad zatreba reklamacija ili doterivanje, nemaš kome da se obratiš — garancija postoji samo na papiru. Sve popravke padnu na tvoj trošak.' },
+      { k: 'Loš odnos u kupovini', t: 'Nejasan dogovor, skriveni troškovi', d: 'Usmeni dogovori i cena bez raščlanjenih stavki. Posle potpisa iskaču dodatni troškovi i nesporazumi, jer ništa nije jasno zapisano unapred. Konačan račun bude znatno veći od dogovorenog.' },
+    ];
+  }
+
+  brands() {
+    return [
+      { key: 'schuco', name: 'Schüco', origin: 'Profil · Nemačka', slotId: 'brand-logo-schuco', d: 'Nemački sistem sa samog vrha industrije. Radimo ga za zahtevne kuće, vile i poslovne objekte sa velikim staklenim površinama i višim zahtevima za sigurnost i izolaciju. Cenovno je u premium klasi. Najpoznatiji je po preciznosti izrade, najširem izboru sistema i vrhunskom zaptivanju — sigurnost, tišina i dugovečnost.' },
+      { key: 'reynaers', name: 'Reynaers', origin: 'Profil · Belgija', slotId: 'brand-logo-reynaers', d: 'Belgijski sistem koji radimo za velike klizne zidove, minimal-frame ostakljenja i moderne fasade. Cenovno viši-srednji do premium. Najpoznatiji je po vrhunskom inženjeringu i sposobnosti da nosi velika, teška krila bez ugibanja — maksimum stakla uz lak hod.' },
+      { key: 'siegenia', name: 'Siegenia', origin: 'Okov · Nemačka', slotId: 'brand-logo-siegenia', d: 'Nemački okov koji ugrađujemo na zahtevnija i teža krila. Cenovno premium okov. Najpoznatiji je po glatkom hodu, pouzdanim tačkama zaključavanja i regulaciji u tri pravca — krilo naleže ravnomerno i dihtuje godinama, a lako se šteluje.' },
+      { key: 'cortizo', name: 'Cortizo', origin: 'Profil · Španija', slotId: 'brand-logo-cortizo', d: 'Španski sistem koji radimo za moderne kuće, stanove i klizne sisteme. Cenovno je odličan balans — sredina, sa dizajnom bliskim premium klasi. Najpoznatiji je po tankim profilima, lepim eloksažama i pouzdanom okovu — estetika po fer ceni.' },
+      { key: 'maco', name: 'Maco', origin: 'Okov · Austrija', slotId: 'brand-logo-maco', d: 'Austrijski okov koji radimo za širok raspon prozora i vrata. Cenovno srednja do viša klasa. Najpoznatiji je po izdržljivosti kroz desetine hiljada ciklusa, dobroj antikorozivnoj zaštiti i širokoj dostupnosti rezervnih delova.' },
+      { key: 'alumil', name: 'Alumil', origin: 'Profil · Grčka', slotId: 'brand-logo-alumil', d: 'Grčki sistem sa širokim programom prozora, vrata i fasada. Radimo ga za stambene i poslovne objekte gde se traži pouzdan sistem po fer ceni. Cenovno srednja klasa. Najpoznatiji je po sertifikovanoj termici, stabilnosti profila i dobrom odnosu kvaliteta i cene, uz brze rokove.' },
+      { key: 'fapim', name: 'Fapim', origin: 'Okov · Italija', slotId: 'brand-logo-fapim', d: 'Italijanski okov koji biramo za aluminijumske sisteme i klizne mehanizme. Cenovno srednja klasa. Najpoznatiji je po kvalitetnoj obradi, tihom hodu i pouzdanom radu na kliznim i otklopno-okretnim krilima.' },
+      { key: 'aluris', name: 'Aluris', origin: 'Profil · Srbija', slotId: 'brand-logo-aluris', d: 'Domaći, srpski sistem koji radimo za standardne prozore i vrata na domaćem tržištu. Cenovno je najpristupačniji u našoj ponudi. Najpoznatiji je po povoljnoj ceni i brzim rokovima, a kvalitetom potpuno pokriva potrebe većine domaćih objekata.' },
+      { key: 'guardian', name: 'Guardian', origin: 'Staklo · SAD', slotId: 'brand-logo-guardian', d: 'Američki proizvođač stakla svetskog ranga. Koristimo njihova low-e i suncozaštitna stakla za bolju izolaciju i kontrolu pregrevanja leti. Najpoznatiji je po naprednim premazima koji čuvaju toplotu zimi, a smanjuju pregrevanje leti — uz visoku prozirnost.' },
+      { key: 'drvoal', name: 'Drvo-AL', origin: 'Profil · Naša radionica', own: true, d: 'Sistem naše radionice — naš flagship model drvo-aluminijumske stolarije, dokazan u projektima širom Srbije već 20 godina. Radimo ga za kuće i vile gde se želi toplina drveta iznutra i otpornost aluminijuma spolja. Cenovno premium. Najpoznatiji je po niskom Uw, minimalnom održavanju i tome što ga proizvodimo sami — od profila do ugradnje.' },
+    ];
+  }
+
+  // Godišnji trošak transmisionih gubitaka kroz otvor, u evrima.
+  cost(uw, area) {
+    const HDD = this.props.hdd ?? 2500;
+    const CDD = 300;
+    const COP = 3;
+    const cenaGrejanje = this.props.cenaGrejanje ?? 0.11;
+    const cenaStruje = this.props.cenaStruje ?? 0.15;
+    const heatKWh = uw * area * HDD * 24 / 1000;
+    const coolKWh = uw * area * CDD * 24 / 1000 / COP;
+    return heatKWh * cenaGrejanje + coolKWh * cenaStruje;
+  }
+
+  heroMute(el) {
+    if (!el) return;
+    // React's `muted` attribute is unreliable — force it as a property so the loop is truly silent.
+    el.muted = true; el.defaultMuted = true; el.volume = 0; el.playsInline = true;
+  }
+  heroPlay(el) {
+    this.heroMute(el);
+    if (el && el.paused) { try { el.currentTime = 0; const p = el.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+  }
+  // Granični frejmovi A→B su skoro identični, pa umesto crossfade-a (koji dupla sliku i muti)
+  // radimo čist rez: incoming se unapred zagreje (decode) i pušta ispod, pa je smena trenutna i oštra.
+  heroPrime(next) {
+    const incoming = next === 1 ? this._heroB : this._heroA;
+    this.heroMute(incoming);
+    if (incoming) { try { incoming.currentTime = 0; const p = incoming.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+  }
+  heroCut(next) {
+    this._primed = false;
+    const outgoing = next === 1 ? this._heroA : this._heroB;
+    if ((this.state.heroPhase || 0) !== next) this.setState({ heroPhase: next });
+    // NE resetovati currentTime ovde — outgoing je još vidljiv jedan paint pre nego opacity padne
+    // na 0, pa bi skok na frejm 0 bljesnuo. Pauziramo (zadržava poslednji frejm); reset radi
+    // heroPrime kad ovaj klip sledeći put krene kao incoming (dok je opacity 0).
+    if (outgoing) { try { outgoing.pause(); } catch (e) {} }
+  }
+  renderVals() {
+    const phase = this.state.heroPhase || 0; // 0 = clip A, 1 = clip B
+    const PRIME = 0.5; // koliko pre kraja se incoming zagreje (decode) da nema hitcha
+    const stepHero = (cur, incoming, next) => {
+      if (!cur || (this.state.heroPhase || 0) === next || !cur.duration) return;
+      if (!this._primed && cur.currentTime >= cur.duration - PRIME) { this._primed = true; this.heroPrime(next); }
+      if (this._primed && incoming && incoming.currentTime > 0 && cur.currentTime >= cur.duration - 0.06) this.heroCut(next);
+    };
+    const heroVals = {
+      heroAOp: phase === 0 ? 1 : 0,
+      heroBOp: phase === 1 ? 1 : 0,
+      heroARef: (el) => { this._heroA = el; this.heroMute(el); if (el && phase === 0) this.heroPlay(el); },
+      heroBRef: (el) => { this._heroB = el; this.heroMute(el); if (el && phase === 1) this.heroPlay(el); },
+      onHeroATime: () => stepHero(this._heroA, this._heroB, 1),
+      onHeroBTime: () => stepHero(this._heroB, this._heroA, 0),
+      onHeroAEnd: () => { if ((this.state.heroPhase || 0) === 0) this.heroCut(1); },
+      onHeroBEnd: () => { if ((this.state.heroPhase || 0) === 1) this.heroCut(0); },
+    };
+    const sys = this.systems();
+    const a = sys[this.state.aKey] || sys.cs77;
+    let b = sys[this.state.bKey] || sys.pvc;
+    const bUwNum = parseFloat(this.state.bUw);
+    if (this.state.bUw !== '' && !isNaN(bUwNum) && bUwNum > 0) {
+      b = { name: 'tvoja procena', uw: bUwNum };
+    }
+    const opening = Number(this.state.opening) > 0 ? Number(this.state.opening) : 0;
+    const costA = this.cost(a.uw, opening);
+    const costB = this.cost(b.uw, opening);
+    const save = Math.max(0, costB - costA);
+    const eur = (n) => Math.round(n).toLocaleString('sr-RS') + ' €';
+
+    // problem carousel — 3 visible, sliding track (loop like brand carousel)
+    const P = this.problems();
+    const NP = P.length;
+    const probTrack = P.concat(P).map((c) => ({ k: c.k, t: c.t, d: c.d }));
+
+    // brand carousel: duplicate the list so the slide can loop seamlessly
+    const B = this.brands();
+    const N = B.length;
+    const brandTrack = B.concat(B).map((bd, i) => {
+      const active = this.state.bHover === i;
+      return {
+        name: bd.name,
+        origin: bd.origin,
+        d: bd.d,
+        isOwn: !!bd.own,
+        isSlot: !bd.own,
+        slotId: bd.slotId,
+        maxH: active ? '480px' : '0px',
+        op: active ? 1 : 0,
+        mt: active ? '13px' : '0px',
+        bg: active ? '#22493A' : '#FFFFFF',
+        border: active ? '#22493A' : '#E2DDD1',
+        nameColor: active ? '#FFFFFF' : '#1A1E1B',
+        originColor: active ? '#9DBBAC' : '#A9A897',
+        detailColor: active ? '#D5E0D6' : '#5A6159',
+        shadow: active ? '0 12px 30px rgba(34,73,58,0.22)' : 'none',
+        enter: () => this.setState({ bHover: i, bPaused: true }),
+        leave: () => this.setState({ bHover: null }),
+      };
+    });
+
+    return {
+      ...heroVals,
+      navClass: this.state.menuOpen ? 'is-open' : '',
+      hdrClass: this.state.scrolled ? 'is-scrolled' : '',
+      goTop: (e) => { if (e) e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      roomVal: this.state.room,
+      openingVal: this.state.opening,
+      bUwVal: this.state.bUw,
+      aKey: this.state.aKey,
+      bKey: this.state.bKey,
+      nameA: a.name,
+      nameB: b.name,
+      uwA: a.uw.toFixed(1),
+      uwB: b.uw.toFixed(1),
+      costA: eur(costA),
+      costB: eur(costB),
+      saveYear: eur(save),
+      save20: eur(save * 20),
+      onA: (e) => this.setState({ aKey: e.target.value }),
+      onB: (e) => this.setState({ bKey: e.target.value }),
+      onBUw: (e) => this.setState({ bUw: e.target.value }),
+      onRoom: (e) => this.setState({ room: e.target.value }),
+      onOpening: (e) => this.setState({ opening: e.target.value }),
+      slideShift: (-this.state.slide * 100) + '%',
+      dots: [0, 1, 2, 3, 4].map((i) => ({
+        bg: i === this.state.slide ? '#22493A' : '#C9C2B2',
+        go: () => this.setState({ slide: i }),
+      })),
+      probTrack,
+      probShift: 'calc(var(--prob-step, -33.3333%) * ' + this.state.pi + ')',
+      probTransition: this.state.pNoAnim ? 'none' : 'transform .55s cubic-bezier(.4,0,.2,1)',
+      probPrev: () => { this.setState({ probPaused: true }); this.probPrev(); },
+      probNext: () => { this.setState({ probPaused: true }); this.probNext(); },
+      brandTrack,
+      brandShift: 'calc(var(--brand-step, -33.3333%) * ' + this.state.bi + ')',
+      brandTransition: this.state.bNoAnim ? 'none' : 'transform .55s cubic-bezier(.4,0,.2,1)',
+      pauseLoop: () => { if (!this.state.bPaused) this.setState({ bPaused: true }); },
+      brandNavOp: this.state.bPaused ? 1 : 0,
+      brandNavPe: this.state.bPaused ? 'auto' : 'none',
+      brandNext: () => {
+        this.setState((s) => {
+          const bi = s.bi + 1;
+          if (bi >= N) {
+            setTimeout(() => this.setState({ bi: 0, bNoAnim: true }, () => {
+              requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ bNoAnim: false })));
+            }), 620);
+          }
+          return { bi };
+        });
+      },
+      brandPrev: () => {
+        if (this.state.bi <= 0) {
+          this.setState({ bi: N, bNoAnim: true }, () => {
+            requestAnimationFrame(() => requestAnimationFrame(() => this.setState({ bNoAnim: false, bi: N - 1 })));
+          });
+        } else {
+          this.setState((s) => ({ bi: s.bi - 1 }));
+        }
+      },
+      mailVal: this.state.mail,
+      subbed: this.state.subbed,
+      notSubbed: !this.state.subbed,
+      onMail: (e) => this.setState({ mail: e.target.value }),
+      onSubscribe: (e) => { e.preventDefault(); this.setState({ subbed: true }); },
+      contactSent: this.state.contactSent,
+      contactOpen: !this.state.contactSent,
+      onContact: (e) => { e.preventDefault(); this.setState({ contactSent: true }); },
+      ralSlides: this.ralData(),
+      ralShift: (-this.state.ral * 100) + '%',
+      ralDots: this.ralData().map((_, i) => ({
+        bg: i === this.state.ral ? '#22493A' : '#C9C2B2',
+        go: () => this.setState({ ral: i }),
+      })),
+      ralPrev: () => this.setState((s) => ({ ral: (s.ral + this.ralData().length - 1) % this.ralData().length })),
+      ralNext: () => this.setState((s) => ({ ral: (s.ral + 1) % this.ralData().length })),
+
+      // ---- scheduler ----
+      schedOpen: this.state.sched,
+      schedDone: this.state.schedDoneFlag,
+      schedNotDone: !this.state.schedDoneFlag,
+      openSched: () => {
+        const ok = this.state.fName.trim() && this.state.fEmail.trim() && this.state.fPhone.trim();
+        if (!ok) { this.setState({ schedErr: true }); return; }
+        this.setState({ sched: true, schedDoneFlag: false, schedTime: null, schedErr: false });
+      },
+      schedError: this.state.schedErr,
+      fNameVal: this.state.fName,
+      fEmailVal: this.state.fEmail,
+      fPhoneVal: this.state.fPhone,
+      onFName: (e) => this.setState({ fName: e.target.value, schedErr: false }),
+      onFEmail: (e) => this.setState({ fEmail: e.target.value, schedErr: false }),
+      onFPhone: (e) => this.setState({ fPhone: e.target.value, schedErr: false }),
+      closeSched: () => this.setState({ sched: false }),
+      stop: (e) => e.stopPropagation(),
+      schedDays: this.schedDayList().map((d, i) => {
+        const on = i === this.state.schedDayIdx;
+        return {
+          dow: d.dow, num: d.num, mon: d.mon,
+          bg: on ? '#22493A' : '#FFFFFF',
+          border: on ? '#22493A' : '#E2DDD1',
+          dowColor: on ? '#9DBBAC' : '#6A7168',
+          numColor: on ? '#FFFFFF' : '#1A1E1B',
+          monColor: on ? '#9DBBAC' : '#A9A897',
+          pick: () => this.setState({ schedDayIdx: i, schedTime: null }),
+        };
+      }),
+      schedDayLabel: (this.schedDayList()[this.state.schedDayIdx] || {}).full || '',
+      schedSlots: this.schedTimeList().map((t) => {
+        const on = this.state.schedTime === t;
+        return {
+          time: t,
+          bg: on ? '#22493A' : '#FFFFFF',
+          border: on ? '#22493A' : '#E2DDD1',
+          color: on ? '#FFFFFF' : '#1A1E1B',
+          pick: () => this.setState({ schedTime: t }),
+        };
+      }),
+      schedDisabled: !this.state.schedTime,
+      schedBtnLabel: this.state.schedTime ? 'Potvrdi termin — ' + ((this.schedDayList()[this.state.schedDayIdx] || {}).full || '') + ' u ' + this.state.schedTime : 'Izaberi vreme',
+      schedBtnBg: this.state.schedTime ? '#22493A' : '#E7E3D8',
+      schedBtnColor: this.state.schedTime ? '#FFFFFF' : '#A9A897',
+      schedBtnCursor: this.state.schedTime ? 'pointer' : 'not-allowed',
+      schedBtnPe: this.state.schedTime ? 'auto' : 'none',
+      schedConfirm: () => { if (this.state.schedTime) this.setState({ schedDoneFlag: true }); },
+      schedResult: ((this.schedDayList()[this.state.schedDayIdx] || {}).full || '') + ' u ' + (this.state.schedTime || ''),
+    };
+  }
+}
+</script>
+</body>
+</html>
